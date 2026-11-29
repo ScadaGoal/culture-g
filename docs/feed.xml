@@ -8,7 +8,7 @@
     <atom:link href="https://scadagoal.github.io/culture-g/feed.xml" rel="self" type="application/rss+xml"/>
     <language>fr-FR</language>
     <description>Un condense quotidien de l'actualite de l'intelligence artificielle, de la tech et de la science, monte en dialogue et genere automatiquement. L'IA en fil rouge, mais on ouvre large : histoire, sciences dures, societe.</description>
-    <lastBuildDate>Sat, 28 Nov 2026 08:21:54 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 18:00:36 +0000</lastBuildDate>
     <generator>Culture G</generator>
     <itunes:author>Culture G</itunes:author>
     <itunes:subtitle>Votre veille IA, tech et science, chaque matin</itunes:subtitle>
@@ -20,6 +20,47 @@
     <itunes:owner>
       <itunes:name>Culture G</itunes:name>
     </itunes:owner>
+    <item>
+      <title>Superintelligence en vue, l'adieu au premier iPhone</title>
+      <link>https://scadagoal.github.io/culture-g/</link>
+      <guid isPermaLink="false">culture-g-2026-11-29</guid>
+      <pubDate>Sun, 29 Nov 2026 17:58:07 +0000</pubDate>
+      <description>Entre la resolution assistee par IA de l'hypothese de Riemann et la guerre des declarations dans la Silicon Valley, la superintelligence agite la recherche. Pendant ce temps, l'extinction de la 2G enterre le tout premier iPhone, et la prehistoire revele nos plus vieux souvenirs.
+
+Sources de cet episode :
+
+- L'émergence de la superintelligence et les avancées récentes des modèles d'IA
+    Vision IA : https://www.youtube.com/watch?v=euDQ8HSrAfw
+    Numerama : https://www.numerama.com/tech/2386809-gta-6-sur-pc-superintelligence-et-hypothese-de-riemann-le-recap-tech-de-la-semaine.html
+- La fin de la 2G condamne définitivement le tout premier iPhone
+    Numerama : https://www.numerama.com/tech/2386125-liphone-fete-ses-19-ans-en-france-et-il-ne-fonctionnera-plus-dans-deux-semaines.html
+- Il y a 500 000 ans, les premiers humains collectionnaient déjà des pierres insolites
+    ScienceDaily : https://www.sciencedaily.com/releases/2026/11/261128014244.htm
+- Une loi d'une simplicité surprenante pour prédire les collisions de trous noirs
+    ScienceDaily : https://www.sciencedaily.com/releases/2026/11/261126063330.htm
+
+Genere automatiquement par Culture G.</description>
+      <itunes:summary>Entre la resolution assistee par IA de l'hypothese de Riemann et la guerre des declarations dans la Silicon Valley, la superintelligence agite la recherche. Pendant ce temps, l'extinction de la 2G enterre le tout premier iPhone, et la prehistoire revele nos plus vieux souvenirs.
+
+Sources de cet episode :
+
+- L'émergence de la superintelligence et les avancées récentes des modèles d'IA
+    Vision IA : https://www.youtube.com/watch?v=euDQ8HSrAfw
+    Numerama : https://www.numerama.com/tech/2386809-gta-6-sur-pc-superintelligence-et-hypothese-de-riemann-le-recap-tech-de-la-semaine.html
+- La fin de la 2G condamne définitivement le tout premier iPhone
+    Numerama : https://www.numerama.com/tech/2386125-liphone-fete-ses-19-ans-en-france-et-il-ne-fonctionnera-plus-dans-deux-semaines.html
+- Il y a 500 000 ans, les premiers humains collectionnaient déjà des pierres insolites
+    ScienceDaily : https://www.sciencedaily.com/releases/2026/11/261128014244.htm
+- Une loi d'une simplicité surprenante pour prédire les collisions de trous noirs
+    ScienceDaily : https://www.sciencedaily.com/releases/2026/11/261126063330.htm
+
+Genere automatiquement par Culture G.</itunes:summary>
+      <itunes:subtitle>Entre la resolution assistee par IA de l'hypothese de Riemann et la guerre des declarations dans la Silicon Valley, la superintelligence agite la recherche. Pendant ce temps, l'extinction de la 2G enterre le tout premier iPhone, et la prehistoire revele n</itunes:subtitle>
+      <itunes:duration>00:11:51</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <enclosure url="https://scadagoal.github.io/culture-g/episodes/2026-11-29.mp3" length="5689580" type="audio/mpeg"/>
+    </item>
     <item>
       <title>Google repense les Transformers et le NYT bannit Photoshop</title>
       <link>https://scadagoal.github.io/culture-g/</link>
