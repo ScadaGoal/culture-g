@@ -1,5 +1,15 @@
 [
   {
+    "slug": "2026-11-30",
+    "title": "Percées en cryptanalyse, planète naine et trafics de puces",
+    "teaser": "Du décryptage théorique par l'IA à la découverte d'une planète naine dans les archives du système solaire, retour sur les avancées scientifiques et les tensions géopolitiques du moment. Une plongée complète dans l'actualité de la tech et des sciences.",
+    "notes": "Sources de cet episode :\n\n- Cryptanalyse : la percée d'Anthropic qui secoue la recherche\n    Hacker News : https://github.com/zkpstandard/latticefrontier/commit/fc671dd0f4bb6ebe8156477cb852e426be9b2fe3\n    Hacker News : https://twitter.com/AndrewCurran_/status/2127127873802911864\n- Une planète naine candidate dénichée avec l'aide de Claude\n    Hacker News : https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate\n- Géopolitique : 1 milliard de dollars de puces Nvidia contrebandées vers la Chine\n    Hacker News : https://ailately.com/articles/chip-smuggling-route-to-china\n- L'Europe adopte l'IA plus vite que les États-Unis au travail\n    Next.ink : https://next.ink/270729/dans-la-zone-euro-une-adoption-plus-rapide-de-lia-quaux-etats-unis/\n- Découverte en biologie marine : l'organite « Dragon Ball » des abysses\n    ScienceDaily : https://www.sciencedaily.com/releases/2026/11/261128014301.htm\n\nGenere automatiquement par Culture G.",
+    "audio": "2026-11-30.mp3",
+    "bytes": 6448364,
+    "duration": 805.98,
+    "published": "2026-11-30T08:45:16.941883+00:00"
+  },
+  {
     "slug": "2026-11-29",
     "title": "Superintelligence en vue, l'adieu au premier iPhone",
     "teaser": "Entre la resolution assistee par IA de l'hypothese de Riemann et la guerre des declarations dans la Silicon Valley, la superintelligence agite la recherche. Pendant ce temps, l'extinction de la 2G enterre le tout premier iPhone, et la prehistoire revele nos plus vieux souvenirs.",
@@ -528,15 +538,5 @@
     "bytes": 6661677,
     "duration": 832.64,
     "published": "2026-10-02T06:01:27.541555+00:00"
-  },
-  {
-    "slug": "2026-10-01",
-    "title": "Google frappe fort avec Gemini 4 Argon",
-    "teaser": "Au programme aujourd'hui, Google saute une génération avec son nouveau modèle Gemini 4 Argon, OpenAI bloque une attaque industrielle ciblée, et Singapour tente de marier ses citoyens par les mathématiques.",
-    "notes": "Sources de cet episode :\n\n- Gemini 4 Argon : Google dégaine son nouveau poids lourd face à OpenAI et Anthropic\n    Google DeepMind : https://deepmind.google/blog/gemini-4-argon-our-next-era-of-frontier-intelligence/\n    Numerama : https://www.numerama.com/tech/2344493-google-annonce-gemini-4-argon-et-revendique-des-meilleurs-resultats-quopenai-et-anthropic.html\n    Ars Technica : https://arstechnica.com/google/2026/09/google-announces-gemini-4-argon-ai-model-but-you-cant-use-it-yet/\n    Hacker News : https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-argon/\n- Guerre secrète de l'IA : OpenAI neutralise une vaste opération de siphonnage de raisonnement\n    OpenAI : https://openai.com/index/disrupting-a-coordinated-model-distillation-campaign\n    Ars Technica : https://arstechnica.com/ai/2026/09/openai-delays-ipo-over-ai-safety-concerns/\n- SynthID Bio : DeepMind invente le filigrane invisible pour protéines synthétiques\n    Google DeepMind : https://deepmind.google/blog/introducing-synthid-bio/\n    Ars Technica : https://arstechnica.com/science/2026/09/google-figures-out-how-to-watermark-ai-designed-proteins/\n- L'amour algorithmique : quand Singapour marie ses citoyens avec le théorème de Gale-Shapley\n    Hacker News : https://twitter.com/tuakdotsol/status/2105105417760391258\n\nGenere automatiquement par Culture G.",
-    "audio": "2026-10-01.mp3",
-    "bytes": 5351853,
-    "duration": 668.92,
-    "published": "2026-10-01T06:23:04.397250+00:00"
   }
 ]
