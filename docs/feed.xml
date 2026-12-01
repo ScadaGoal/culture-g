@@ -8,7 +8,7 @@
     <atom:link href="https://scadagoal.github.io/culture-g/feed.xml" rel="self" type="application/rss+xml"/>
     <language>fr-FR</language>
     <description>Un condense quotidien de l'actualite de l'intelligence artificielle, de la tech et de la science, monte en dialogue et genere automatiquement. L'IA en fil rouge, mais on ouvre large : histoire, sciences dures, societe.</description>
-    <lastBuildDate>Mon, 30 Nov 2026 08:47:55 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 00:18:55 +0000</lastBuildDate>
     <generator>Culture G</generator>
     <itunes:author>Culture G</itunes:author>
     <itunes:subtitle>Votre veille IA, tech et science, chaque matin</itunes:subtitle>
@@ -20,6 +20,51 @@
     <itunes:owner>
       <itunes:name>Culture G</itunes:name>
     </itunes:owner>
+    <item>
+      <title>Alerte sécurité chez Anthropic, Mistral passe au multimodal</title>
+      <link>https://scadagoal.github.io/culture-g/</link>
+      <guid isPermaLink="false">culture-g-2026-12-01</guid>
+      <pubDate>Tue, 01 Dec 2026 00:17:24 +0000</pubDate>
+      <description>Anthropic suscite de vives inquiétudes en réclamant un frein sur les modèles de pointe alors que Claude signerait une avancée en cryptanalyse. De son côté, Mistral AI dévoile Clipstral, un modèle multimodal d'embedding open-weight ultra performant.
+
+Sources de cet episode :
+
+- Anthropic freine la course aux modèles et fait trembler la cryptographie
+    Ars Technica : https://arstechnica.com/ai/2026/11/anthropic-delays-ai-model-training-to-address-safety-self-improvement-concerns/
+    Numerama : https://www.numerama.com/tech/2388089-la-seule-facon-de-garantir-que-tout-le-monde-respecte-les-regles-dario-amodei-deroule-ses-cinq-principes-pour-imposer-un-rythme-aux-geants-de-lia.html
+    Numerama : https://www.numerama.com/tech/2387957-je-nen-dirai-pas-plus-un-cryptographe-francais-affirme-avoir-vu-la-percee-de-claude-quanthropic-sappreterait-a-devoiler-et-ce-nest-pas-ce-que-lon.html
+    Hacker News : https://twitter.com/justalexoki/status/2127397764250456277
+- Mistral AI lance Clipstral, un modèle multimodal d'embedding open-weights
+    Mistral AI : https://mistral.ai/news/mistral-multimodal-embed/
+- L'IA s'attaque aux grands problèmes ouverts des mathématiques fondamentales
+    MIT Tech Review : https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/
+- Culture Tech : Une seule carte graphique contient plus de transistors que la planète entière en 1972
+    Hacker News : https://piyh.github.io/transistor-history-vs-flagship-devices/
+
+Genere automatiquement par Culture G.</description>
+      <itunes:summary>Anthropic suscite de vives inquiétudes en réclamant un frein sur les modèles de pointe alors que Claude signerait une avancée en cryptanalyse. De son côté, Mistral AI dévoile Clipstral, un modèle multimodal d'embedding open-weight ultra performant.
+
+Sources de cet episode :
+
+- Anthropic freine la course aux modèles et fait trembler la cryptographie
+    Ars Technica : https://arstechnica.com/ai/2026/11/anthropic-delays-ai-model-training-to-address-safety-self-improvement-concerns/
+    Numerama : https://www.numerama.com/tech/2388089-la-seule-facon-de-garantir-que-tout-le-monde-respecte-les-regles-dario-amodei-deroule-ses-cinq-principes-pour-imposer-un-rythme-aux-geants-de-lia.html
+    Numerama : https://www.numerama.com/tech/2387957-je-nen-dirai-pas-plus-un-cryptographe-francais-affirme-avoir-vu-la-percee-de-claude-quanthropic-sappreterait-a-devoiler-et-ce-nest-pas-ce-que-lon.html
+    Hacker News : https://twitter.com/justalexoki/status/2127397764250456277
+- Mistral AI lance Clipstral, un modèle multimodal d'embedding open-weights
+    Mistral AI : https://mistral.ai/news/mistral-multimodal-embed/
+- L'IA s'attaque aux grands problèmes ouverts des mathématiques fondamentales
+    MIT Tech Review : https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/
+- Culture Tech : Une seule carte graphique contient plus de transistors que la planète entière en 1972
+    Hacker News : https://piyh.github.io/transistor-history-vs-flagship-devices/
+
+Genere automatiquement par Culture G.</itunes:summary>
+      <itunes:subtitle>Anthropic suscite de vives inquiétudes en réclamant un frein sur les modèles de pointe alors que Claude signerait une avancée en cryptanalyse. De son côté, Mistral AI dévoile Clipstral, un modèle multimodal d'embedding open-weight ultra performant.</itunes:subtitle>
+      <itunes:duration>00:08:18</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <enclosure url="https://scadagoal.github.io/culture-g/episodes/2026-12-01.mp3" length="3985004" type="audio/mpeg"/>
+    </item>
     <item>
       <title>Percées en cryptanalyse, planète naine et trafics de puces</title>
       <link>https://scadagoal.github.io/culture-g/</link>
