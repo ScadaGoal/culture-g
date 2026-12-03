@@ -1,5 +1,15 @@
 [
   {
+    "slug": "2026-12-03",
+    "title": "Amazon, Google, DeepMind : la grande offensive",
+    "teaser": "Amazon lance son premier modèle ouvert Ergo, Google accélère avec Gemini 4 Live, et la cryptographie post-quantique s'impose en urgence.",
+    "notes": "Sources de cet episode :\n\n- AWS re:Invent : Amazon lance son premier modèle ouvert Ergo et repense ses puces\n    Next.ink : https://next.ink/271598/aws-reinvent-un-premier-modele-ouvert-du-controle-dagents-et-une-suite-bureautique/\n- Google officialise Gemini 4 Live et accélère sur la voix\n    Ars Technica : https://arstechnica.com/ai/2026/12/google-reveals-gemini-4-live-and-gemini-4-live-translate-with-a-major-speed-boost/\n- Cryptographie post-quantique : la tech et la NSA tirent la sonnette d'alarme\n    Numerama : https://www.numerama.com/cyberguerre/2390739-on-nous-a-briefes-le-gotha-de-la-tech-appelle-a-migrer-durgence-vers-un-chiffrement-post-ia.html\n    Hacker News : https://openai.com/index/joint-statement-post-quantum-cryptography/\n    Hacker News : https://words.filippo.io/nsa-advisory/\n    Hacker News : https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/\n- CellGemma de Google DeepMind : l'IA au service de la recherche contre le cancer\n    Hacker News : https://deepmind.google/models/gemma/cellgemma/\n- Nvidia et SpaceX s'allient pour déployer des centres de données dans l'espace\n    Hacker News : https://www.nextplatform.com/compute/2026/12/02/nvidia-partners-with-spacex-to-launch-datacenters-into-space/5313880\n\nGenere automatiquement par Culture G.",
+    "audio": "2026-12-03.mp3",
+    "bytes": 3269228,
+    "duration": 408.58,
+    "published": "2026-12-03T10:41:52.190224+00:00"
+  },
+  {
     "slug": "2026-12-02",
     "title": "Le bal des modeles s'accelere entre Mistral, Amazon et Anthropic",
     "teaser": "Decouvrez les nouveaux modeles audio de Mistral et le geant Ergo d'Amazon, l'etude d'Anthropic sur la cryptographie, et la super-glace inspiree de la Seconde Guerre mondiale.",
@@ -528,15 +538,5 @@
     "bytes": 4822317,
     "duration": 602.72,
     "published": "2026-10-05T06:32:42.398935+00:00"
-  },
-  {
-    "slug": "2026-10-04",
-    "title": "Kolibri d'Aleph Alpha, crise chez OpenAI et vide quantique",
-    "teaser": "Aleph Alpha dévoile Kolibri, un modèle européen open-weight à l'efficience remarquable, pendant qu'OpenAI essuie une démission critique sur la sécurité. L'émission fait aussi le point sur l'usage de Claude Opus 5.5, le survol de la Terre par Juice et une percée sur la supraconductivité.",
-    "notes": "Sources de cet episode :\n\n- Aleph Alpha lance Kolibri, un modèle IA européen souverain en open-weight\n    Hacker News : https://tej.as/blog/aleph-alpha-kolibri\n    Hacker News : https://aleph-alpha.com/en/blog/kolibri-has-landed-a-sovereign-open-weight-model/\n- Culture d'entreprise 'brisée' : un nouveau responsable de la sécurité quitte OpenAI\n    Hacker News : https://www.theguardian.com/technology/2026/oct/03/openai-safety-leader-quits-warning-ai-companys-culture-is-broken\n- Tirer le meilleur parti de Claude Opus 5.5 dans vos workflows\n    Hacker News : https://claude.dev/blog/getting-the-most-out-of-opus-5-5/\n- Espace : la sonde Juice utilise la Terre comme fronde vers Jupiter\n    ScienceDaily : https://www.sciencedaily.com/releases/2026/10/261001214102.htm\n- Physique : doper un supraconducteur grâce aux fluctuations du vide quantique\n    ScienceDaily : https://www.sciencedaily.com/releases/2026/09/260930225456.htm\n\nGenere automatiquement par Culture G.",
-    "audio": "2026-10-04.mp3",
-    "bytes": 5931117,
-    "duration": 741.32,
-    "published": "2026-10-04T06:21:22.055727+00:00"
   }
 ]
