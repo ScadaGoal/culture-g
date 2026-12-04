@@ -8,7 +8,7 @@
     <atom:link href="https://scadagoal.github.io/culture-g/feed.xml" rel="self" type="application/rss+xml"/>
     <language>fr-FR</language>
     <description>Un condense quotidien de l'actualite de l'intelligence artificielle, de la tech et de la science, monte en dialogue et genere automatiquement. L'IA en fil rouge, mais on ouvre large : histoire, sciences dures, societe.</description>
-    <lastBuildDate>Thu, 03 Dec 2026 10:43:15 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 01:20:30 +0000</lastBuildDate>
     <generator>Culture G</generator>
     <itunes:author>Culture G</itunes:author>
     <itunes:subtitle>Votre veille IA, tech et science, chaque matin</itunes:subtitle>
@@ -20,6 +20,49 @@
     <itunes:owner>
       <itunes:name>Culture G</itunes:name>
     </itunes:owner>
+    <item>
+      <title>Alerte post-quantique, Mistral Crash et Molmo 3</title>
+      <link>https://scadagoal.github.io/culture-g/</link>
+      <guid isPermaLink="false">culture-g-2026-12-04</guid>
+      <pubDate>Fri, 04 Dec 2026 01:18:51 +0000</pubDate>
+      <description>La sécurité d'Internet bouleversée par l'urgence post-quantique, et de nouvelles percées en intelligence artificielle physique chez Mistral et Allen AI. Un point complet sur l'actualité technologique.
+
+Sources de cet episode :
+
+- Alerte générale aux États-Unis : la course d'urgence vers le chiffrement post-quantique
+    Ars Technica : https://arstechnica.com/security/2026/12/nsa-advises-immediate-transition-to-quantum-safe-crypto-what-you-should-know/
+    Numerama : https://www.numerama.com/tech/2391309-le-chiffrement-en-ebullition-la-nsa-sonne-lalarme-et-en-24-heures-cloudflare-wireguard-et-solana-avancent-leur-calendrier-durgence.html
+    Hacker News : https://blog.cloudflare.com/project-quantum-leap/
+- Mistral AI s'attaque à la physique avec Mistral Crash Dynamics
+    Mistral AI : https://mistral.ai/news/mistral-crash-dynamics/
+- Molmo 3 d'Allen AI : la vision par ordinateur apprend à comprendre la 3D
+    Hugging Face : https://huggingface.co/blog/allenai/molmo3
+- Archéologie : Deux tombes royales mayas intactes mises au jour au Guatemala
+    Ars Technica : https://arstechnica.com/science/2026/12/two-intact-royal-tombs-discovered-in-guatemalan-jungle/
+
+Genere automatiquement par Culture G.</description>
+      <itunes:summary>La sécurité d'Internet bouleversée par l'urgence post-quantique, et de nouvelles percées en intelligence artificielle physique chez Mistral et Allen AI. Un point complet sur l'actualité technologique.
+
+Sources de cet episode :
+
+- Alerte générale aux États-Unis : la course d'urgence vers le chiffrement post-quantique
+    Ars Technica : https://arstechnica.com/security/2026/12/nsa-advises-immediate-transition-to-quantum-safe-crypto-what-you-should-know/
+    Numerama : https://www.numerama.com/tech/2391309-le-chiffrement-en-ebullition-la-nsa-sonne-lalarme-et-en-24-heures-cloudflare-wireguard-et-solana-avancent-leur-calendrier-durgence.html
+    Hacker News : https://blog.cloudflare.com/project-quantum-leap/
+- Mistral AI s'attaque à la physique avec Mistral Crash Dynamics
+    Mistral AI : https://mistral.ai/news/mistral-crash-dynamics/
+- Molmo 3 d'Allen AI : la vision par ordinateur apprend à comprendre la 3D
+    Hugging Face : https://huggingface.co/blog/allenai/molmo3
+- Archéologie : Deux tombes royales mayas intactes mises au jour au Guatemala
+    Ars Technica : https://arstechnica.com/science/2026/12/two-intact-royal-tombs-discovered-in-guatemalan-jungle/
+
+Genere automatiquement par Culture G.</itunes:summary>
+      <itunes:subtitle>La sécurité d'Internet bouleversée par l'urgence post-quantique, et de nouvelles percées en intelligence artificielle physique chez Mistral et Allen AI. Un point complet sur l'actualité technologique.</itunes:subtitle>
+      <itunes:duration>00:09:12</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <enclosure url="https://scadagoal.github.io/culture-g/episodes/2026-12-04.mp3" length="4414700" type="audio/mpeg"/>
+    </item>
     <item>
       <title>Amazon, Google, DeepMind : la grande offensive</title>
       <link>https://scadagoal.github.io/culture-g/</link>

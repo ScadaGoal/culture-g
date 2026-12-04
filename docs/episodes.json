@@ -1,5 +1,15 @@
 [
   {
+    "slug": "2026-12-04",
+    "title": "Alerte post-quantique, Mistral Crash et Molmo 3",
+    "teaser": "La sécurité d'Internet bouleversée par l'urgence post-quantique, et de nouvelles percées en intelligence artificielle physique chez Mistral et Allen AI. Un point complet sur l'actualité technologique.",
+    "notes": "Sources de cet episode :\n\n- Alerte générale aux États-Unis : la course d'urgence vers le chiffrement post-quantique\n    Ars Technica : https://arstechnica.com/security/2026/12/nsa-advises-immediate-transition-to-quantum-safe-crypto-what-you-should-know/\n    Numerama : https://www.numerama.com/tech/2391309-le-chiffrement-en-ebullition-la-nsa-sonne-lalarme-et-en-24-heures-cloudflare-wireguard-et-solana-avancent-leur-calendrier-durgence.html\n    Hacker News : https://blog.cloudflare.com/project-quantum-leap/\n- Mistral AI s'attaque à la physique avec Mistral Crash Dynamics\n    Mistral AI : https://mistral.ai/news/mistral-crash-dynamics/\n- Molmo 3 d'Allen AI : la vision par ordinateur apprend à comprendre la 3D\n    Hugging Face : https://huggingface.co/blog/allenai/molmo3\n- Archéologie : Deux tombes royales mayas intactes mises au jour au Guatemala\n    Ars Technica : https://arstechnica.com/science/2026/12/two-intact-royal-tombs-discovered-in-guatemalan-jungle/\n\nGenere automatiquement par Culture G.",
+    "audio": "2026-12-04.mp3",
+    "bytes": 4414700,
+    "duration": 551.77,
+    "published": "2026-12-04T01:18:51.796688+00:00"
+  },
+  {
     "slug": "2026-12-03",
     "title": "Amazon, Google, DeepMind : la grande offensive",
     "teaser": "Amazon lance son premier modèle ouvert Ergo, Google accélère avec Gemini 4 Live, et la cryptographie post-quantique s'impose en urgence.",
