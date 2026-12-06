@@ -1,5 +1,15 @@
 [
   {
+    "slug": "2026-12-06",
+    "title": "Alerte crypto par l'IA et Mistral dégaine Vibe",
+    "teaser": "OpenAI et Anthropic sonnent l'alarme sur la fragilité soudaine des clés de chiffrement du Web face aux modèles d'IA. Pendant ce temps, Mistral transforme son interface en agent pour développeurs et la Californie s'attaque aux chatbots de service client.",
+    "notes": "Sources de cet episode :\n\n- Alerte sur la cryptographie : OpenAI et Anthropic appellent à adopter d'urgence le post-quantique\n    OpenAI : https://openai.com/index/joint-statement-recent-advances-cryptography\n    Hacker News : https://www.anthropic.com/news/joint-statement-cryptography\n    Hacker News : https://www.int08h.com/post/how-cooked-are-your-keys/\n    Hacker News : https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8\n- Mistral Vibe : le nouvel agent français taillé pour digérer les bases de code géantes\n    Hacker News : https://mistral.ai/products/vibe/\n- Service client : la Californie veut réimposer un interlocuteur humain face au tout-IA\n    Hacker News : https://calmatters.digitaldemocracy.org/bills/b-29278\n- Archéologie & Scan 3D : le secret du cadenas vieux de 400 ans percé sans ouvrir l'artefact\n    ScienceDaily : https://www.sciencedaily.com/releases/2026/12/261201005910.htm\n\nGenere automatiquement par Culture G.",
+    "audio": "2026-12-06.mp3",
+    "bytes": 5761772,
+    "duration": 720.16,
+    "published": "2026-12-06T07:48:23.312306+00:00"
+  },
+  {
     "slug": "2026-12-05",
     "title": "Quand l'IA bouscule la cryptographie mondiale",
     "teaser": "Des alertes de securite federale aux Etats-Unis precipitent l'abandon de standards de chiffrement historiques sous la pression des modeles d'IA. Pendant ce temps, Alibaba degaine un modele hybride et des poissons du dix-neuvieme siecle refont surface dans le Missouri.",
@@ -528,15 +538,5 @@
     "bytes": 9749229,
     "duration": 1218.6,
     "published": "2026-10-08T06:43:07.764385+00:00"
-  },
-  {
-    "slug": "2026-10-07",
-    "title": "Mistral sort Le Chonk : un colosse français face aux géants",
-    "teaser": "Mistral AI dévoile Mistral Large 4, surnommé Le Chonk, un modèle de plus de mille milliards de paramètres entraîné en Europe. Nous aborderons aussi les avancées d'OpenAI en mathématiques et la nuance face aux effets d'annonce en biologie.",
-    "notes": "Sources de cet episode :\n\n- Mistral Large 4 : le champion français de l'IA sort l'artillerie lourde\n    Hacker News : https://mistral.ai/news/mistral-large-4/\n    Next.ink : https://next.ink/260208/mistral-lance-une-preversion-de-son-llm-frontiere-mistrale-large-surnomme-le-chonk/\n    Numerama : https://www.numerama.com/tech/2347595-mistral-relance-la-france-dans-la-course-a-lia-et-devoile-le-chonk-un-modele-de-frontiere-a-1000-milliards-de-parametres.html\n- OpenAI publie ses avancées en mathématiques fondamentales\n    OpenAI : https://openai.com/index/sharing-ai-progress-in-mathematics\n    Hacker News : https://openai.com/index/sharing-ai-progress-in-mathematics/\n- Claude et CRISPR : un biologiste nuance la « découverte » d'Anthropic\n    Next.ink : https://next.ink/259759/non-anthropic-na-pas-decouvert-un-systeme-biologique-comparable-a-crispr/\n- EmbeddingGemma 2 : la recherche multimodale accessible en open source\n    Google DeepMind : https://deepmind.google/blog/embeddinggemma-2-an-open-lightweight-multimodal-embedding-model/\n    Hacker News : https://blog.google/innovation-and-ai/technology/developers-tools/embeddinggemma-2/\n\nGenere automatiquement par Culture G.",
-    "audio": "2026-10-07.mp3",
-    "bytes": 4171821,
-    "duration": 521.4109583333334,
-    "published": "2026-10-07T06:39:08.516892+00:00"
   }
 ]
