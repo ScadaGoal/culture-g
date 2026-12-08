@@ -1,5 +1,15 @@
 [
   {
+    "slug": "2026-12-08",
+    "title": "OpenAI réclame un frein, Meta envahit nos machines",
+    "teaser": "Le directeur scientifique d'OpenAI appelle à instaurer des seuils d'arrêt stricts face à la course aux armements de l'IA, pendant que Meta lance son agent autonome Muse en Europe. Nous verrons aussi comment les modèles trébuchent sur les hautes mathématiques et pourquoi le streaming purge des millions de morceaux synthétiques.",
+    "notes": "Sources de cet episode :\n\n- Le scientifique en chef d'OpenAI réclame un point d'arrêt dans la course aux modèles\n    MIT Tech Review : https://www.technologyreview.com/2026/12/07/1151275/the-download-openai-chief-scientist-ai-slowdown/\n    MIT Tech Review : https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/\n- Meta lance Muse en Europe : la bataille des agents IA personnels est lancée\n    Next.ink : https://next.ink/272591/meta-lance-son-agent-ia-muse-en-europe/\n    Numerama : https://www.numerama.com/tech/2394503-meta-lance-muse-en-france-on-a-teste-lagent-ia-qui-impressionne-les-etats-unis.html\n- Quand l'IA affronte la haute recherche mathématique : enthousiasme et désillusions\n    Numerama : https://www.numerama.com/tech/2394611-le-mozart-des-maths-a-tente-une-experience-lire-une-preuve-ia-de-claude-en-direct-pour-lexpliquer-et-la-comprendre.html\n    Numerama : https://www.numerama.com/tech/2394483-preuve-dopenai-sur-yang-mills-valide-pour-la-machine-mais-trop-faible-pour-les-physiciens.html\n- Tidal et YouTube s'attaquent à la prolifération de la musique générée par IA\n    Ars Technica : https://arstechnica.com/gadgets/2026/12/tidal-is-kicking-ai-music-off-its-streaming-service/\n    Next.ink : https://next.ink/272493/youtube-va-reduire-la-monetisation-des-videos-musicales-generees-par-ia/\n- Uranus et Neptune : de fausses jumelles aux origines bien distinctes\n    ScienceDaily : https://www.sciencedaily.com/releases/2026/12/261201200725.htm\n\nGenere automatiquement par Culture G.",
+    "audio": "2026-12-08.mp3",
+    "bytes": 5421164,
+    "duration": 677.59,
+    "published": "2026-12-08T00:55:35.582627+00:00"
+  },
+  {
     "slug": "2026-12-07",
     "title": "IA et cryptographie : quand P vs NP fait trembler la NSA",
     "teaser": "Des flottes d'agents IA lancées à l'assaut du problème P contre NP suscitent l'inquiétude de la NSA. Pendant ce temps, Tencent fait avancer les mathématiques open source et la biologie nous révèle un animal sans neurones.",
