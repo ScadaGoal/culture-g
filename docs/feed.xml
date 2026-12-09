@@ -8,7 +8,7 @@
     <atom:link href="https://scadagoal.github.io/culture-g/feed.xml" rel="self" type="application/rss+xml"/>
     <language>fr-FR</language>
     <description>Un condense quotidien de l'actualite de l'intelligence artificielle, de la tech et de la science, monte en dialogue et genere automatiquement. L'IA en fil rouge, mais on ouvre large : histoire, sciences dures, societe.</description>
-    <lastBuildDate>Tue, 08 Dec 2026 00:57:39 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 12:12:02 +0000</lastBuildDate>
     <generator>Culture G</generator>
     <itunes:author>Culture G</itunes:author>
     <itunes:subtitle>Votre veille IA, tech et science, chaque matin</itunes:subtitle>
@@ -20,6 +20,61 @@
     <itunes:owner>
       <itunes:name>Culture G</itunes:name>
     </itunes:owner>
+    <item>
+      <title>Nano Banana 3, neuralese et planètes cachées</title>
+      <link>https://scadagoal.github.io/culture-g/</link>
+      <guid isPermaLink="false">culture-g-2026-12-09</guid>
+      <pubDate>Wed, 09 Dec 2026 12:10:12 +0000</pubDate>
+      <description>Google lance Nano Banana 3 pour révolutionner la retouche d'image, tandis que Microsoft alerte sur le langage opaque des agents autonomes.
+
+Sources de cet episode :
+
+- Google lance Nano Banana 3, le modèle d'image qui veut concurrencer Photoshop
+    Google DeepMind : https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/
+    Numerama : https://www.numerama.com/tech/2396153-la-fin-de-photoshop-google-frappe-fort-avec-nano-banana-3-son-nouveau-modele-dimage.html
+    Hacker News : https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/
+- Microsoft alerte sur le « neuralese », ce langage incompréhensible qu'utilisent les agents IA
+    Numerama : https://www.numerama.com/tech/2396227-microsoft-alerte-sur-le-neuralese-un-code-illisible-pour-les-humains-que-les-agents-ia-utiliseraient-entre-eux.html
+    Ars Technica : https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand/
+- Anthropic bride Claude face aux risques cryptographiques
+    Numerama : https://www.numerama.com/cyberguerre/2396151-rendre-claude-aussi-difficile-que-possible-a-detourner-anthropic-decide-de-brider-ses-ia-haut-de-gamme-et-entretient-la-crainte-dun-chiffrement-casse.html
+    Hacker News : https://web.eecs.umich.edu/~paulgrub/essay.html
+- Quand l'IA aide à dénicher des planètes naines cachées dans les télescopes
+    Numerama : https://www.numerama.com/sciences/2396283-un-doctorant-utilise-claude-pour-chercher-la-planete-9-il-trouve-une-planete-naine-cachee-dans-des-donnees-astronomiques.html
+    Numerama : https://www.numerama.com/tech/2396135-cest-enorme-pour-la-theorie-des-nombres-les-maths-tanguent-encore-levent-alpoge-et-lia-claude-recidivent-sur-de-nouveaux-problemes.html
+- Vega : le créateur de Pokémon Go façonne un modèle 3D du monde réel
+    Hacker News : https://www.nianticspatial.com/blog/vega
+    MIT Tech Review : https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/
+
+Genere automatiquement par Culture G.</description>
+      <itunes:summary>Google lance Nano Banana 3 pour révolutionner la retouche d'image, tandis que Microsoft alerte sur le langage opaque des agents autonomes.
+
+Sources de cet episode :
+
+- Google lance Nano Banana 3, le modèle d'image qui veut concurrencer Photoshop
+    Google DeepMind : https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/
+    Numerama : https://www.numerama.com/tech/2396153-la-fin-de-photoshop-google-frappe-fort-avec-nano-banana-3-son-nouveau-modele-dimage.html
+    Hacker News : https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/
+- Microsoft alerte sur le « neuralese », ce langage incompréhensible qu'utilisent les agents IA
+    Numerama : https://www.numerama.com/tech/2396227-microsoft-alerte-sur-le-neuralese-un-code-illisible-pour-les-humains-que-les-agents-ia-utiliseraient-entre-eux.html
+    Ars Technica : https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand/
+- Anthropic bride Claude face aux risques cryptographiques
+    Numerama : https://www.numerama.com/cyberguerre/2396151-rendre-claude-aussi-difficile-que-possible-a-detourner-anthropic-decide-de-brider-ses-ia-haut-de-gamme-et-entretient-la-crainte-dun-chiffrement-casse.html
+    Hacker News : https://web.eecs.umich.edu/~paulgrub/essay.html
+- Quand l'IA aide à dénicher des planètes naines cachées dans les télescopes
+    Numerama : https://www.numerama.com/sciences/2396283-un-doctorant-utilise-claude-pour-chercher-la-planete-9-il-trouve-une-planete-naine-cachee-dans-des-donnees-astronomiques.html
+    Numerama : https://www.numerama.com/tech/2396135-cest-enorme-pour-la-theorie-des-nombres-les-maths-tanguent-encore-levent-alpoge-et-lia-claude-recidivent-sur-de-nouveaux-problemes.html
+- Vega : le créateur de Pokémon Go façonne un modèle 3D du monde réel
+    Hacker News : https://www.nianticspatial.com/blog/vega
+    MIT Tech Review : https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/
+
+Genere automatiquement par Culture G.</itunes:summary>
+      <itunes:subtitle>Google lance Nano Banana 3 pour révolutionner la retouche d'image, tandis que Microsoft alerte sur le langage opaque des agents autonomes.</itunes:subtitle>
+      <itunes:duration>00:08:53</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <enclosure url="https://scadagoal.github.io/culture-g/episodes/2026-12-09.mp3" length="4262060" type="audio/mpeg"/>
+    </item>
     <item>
       <title>OpenAI réclame un frein, Meta envahit nos machines</title>
       <link>https://scadagoal.github.io/culture-g/</link>
@@ -2440,106 +2495,6 @@ Genere automatiquement par Culture G.</itunes:summary>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
       <enclosure url="https://scadagoal.github.io/culture-g/episodes/2026-10-11.mp3" length="7201773" type="audio/mpeg"/>
-    </item>
-    <item>
-      <title>OpenAI licencie, Anthropic s'attendrit</title>
-      <link>https://scadagoal.github.io/culture-g/</link>
-      <guid isPermaLink="false">culture-g-2026-10-10</guid>
-      <pubDate>Sat, 10 Oct 2026 06:10:46 +0000</pubDate>
-      <description>Entre purges internes chez OpenAI et interdiction de maltraiter les modèles chez Anthropic, le monde de l'intelligence artificielle affiche ses contradictions. Pendant ce temps, une étude douche les espoirs placés dans les agents de code et un Cray-1 renaît à partir de Mac Mini recyclés.
-
-Sources de cet episode :
-
-- Avis de tempête dans les labos : licenciements chez OpenAI et règles éthiques chez Anthropic
-    Numerama : https://www.numerama.com/tech/2350125-openai-nest-pas-une-entreprise-normale-le-licenciement-de-trois-chercheurs-en-securite-tourne-au-bras-de-fer-public.html
-    Hacker News : https://techcrunch.com/2026/10/08/fired-openai-safety-researchers-dispute-misconduct-claims-warn-of-chilling-effect/
-    Next.ink : https://next.ink/260763/anthropic-interdit-de-torturer-claude/
-- Agents d'IA et programmation : générer plus de code ne veut pas dire créer plus de logiciels
-    Ars Technica : https://arstechnica.com/ai/2026/10/ai-coding-agents-generate-more-code-but-not-more-software/
-- Rachat majeur dans l'infrastructure web : Cloudflare s'offre Deno
-    Hacker News : https://deno.com/blog/cloudflare
-- Histoire de l'informatique : un supercalculateur Cray-1 ressuscité avec 30 vieux Mac Mini
-    Ars Technica : https://arstechnica.com/gadgets/2026/10/a-cray-1-supercomputer-replica-from-30-obsolete-mac-minis/
-- Archéologie : de rares outils en bois néandertaliens découverts pétrifiés dans la roche
-    Ars Technica : https://arstechnica.com/science/2026/10/neanderthal-wooden-tools-from-spain-found-preserved-in-stone/
-
-Genere automatiquement par Culture G.</description>
-      <itunes:summary>Entre purges internes chez OpenAI et interdiction de maltraiter les modèles chez Anthropic, le monde de l'intelligence artificielle affiche ses contradictions. Pendant ce temps, une étude douche les espoirs placés dans les agents de code et un Cray-1 renaît à partir de Mac Mini recyclés.
-
-Sources de cet episode :
-
-- Avis de tempête dans les labos : licenciements chez OpenAI et règles éthiques chez Anthropic
-    Numerama : https://www.numerama.com/tech/2350125-openai-nest-pas-une-entreprise-normale-le-licenciement-de-trois-chercheurs-en-securite-tourne-au-bras-de-fer-public.html
-    Hacker News : https://techcrunch.com/2026/10/08/fired-openai-safety-researchers-dispute-misconduct-claims-warn-of-chilling-effect/
-    Next.ink : https://next.ink/260763/anthropic-interdit-de-torturer-claude/
-- Agents d'IA et programmation : générer plus de code ne veut pas dire créer plus de logiciels
-    Ars Technica : https://arstechnica.com/ai/2026/10/ai-coding-agents-generate-more-code-but-not-more-software/
-- Rachat majeur dans l'infrastructure web : Cloudflare s'offre Deno
-    Hacker News : https://deno.com/blog/cloudflare
-- Histoire de l'informatique : un supercalculateur Cray-1 ressuscité avec 30 vieux Mac Mini
-    Ars Technica : https://arstechnica.com/gadgets/2026/10/a-cray-1-supercomputer-replica-from-30-obsolete-mac-minis/
-- Archéologie : de rares outils en bois néandertaliens découverts pétrifiés dans la roche
-    Ars Technica : https://arstechnica.com/science/2026/10/neanderthal-wooden-tools-from-spain-found-preserved-in-stone/
-
-Genere automatiquement par Culture G.</itunes:summary>
-      <itunes:subtitle>Entre purges internes chez OpenAI et interdiction de maltraiter les modèles chez Anthropic, le monde de l'intelligence artificielle affiche ses contradictions. Pendant ce temps, une étude douche les espoirs placés dans les agents de code et un Cray-1 rena</itunes:subtitle>
-      <itunes:duration>00:14:18</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-      <itunes:episodeType>full</itunes:episodeType>
-      <enclosure url="https://scadagoal.github.io/culture-g/episodes/2026-10-10.mp3" length="6860589" type="audio/mpeg"/>
-    </item>
-    <item>
-      <title>Maths sous tension chez OpenAI et séisme vert pour Mistral</title>
-      <link>https://scadagoal.github.io/culture-g/</link>
-      <guid isPermaLink="false">culture-g-2026-10-09</guid>
-      <pubDate>Fri, 09 Oct 2026 06:39:31 +0000</pubDate>
-      <description>OpenAI provoque la colère des mathématiciens en publiant plus de 700 théorèmes bruts, tandis qu'Ecosia abandonne l'IA française Mistral pour des modèles chinois. Décryptage également de la sortie de Haiku 5.5, de la disparition de la pionnière Margaret Hamilton et des chiens renifleurs de puces.
-
-Sources de cet episode :
-
-- OpenAI et les mathématiques : 722 théorèmes publiés, 3 rétractés et une fronde académique
-    Numerama : https://www.numerama.com/tech/2349233-ce-nest-pas-une-demonstration-derudition-mais-de-force-des-mathematiciens-appellent-au-boycott-dopenai-apres-son-nouveau-coup.html
-    Hacker News : https://github.com/openai/math/blob/main/history.md
-    Hacker News : https://twitter.com/danintheory/status/2108065033070789090
-    Hacker News : https://mathstodon.xyz/@tao/117395269325940185
-- Anthropic sort Haiku 5.5 : la bataille des modèles légers s'intensifie
-    Next.ink : https://next.ink/260659/chez-anthropic-haiku-5-5-prend-la-releve-des-petits-modeles-rapides/
-- Ecosia plaque le français Mistral pour des modèles chinois en open weights
-    Next.ink : https://next.ink/260759/ecosia-lache-mistral-et-se-tourne-vers-les-modeles-chinois/
-    Numerama : https://www.numerama.com/tech/2349811-lallemand-ecosia-lache-mistral-et-ose-evoquer-lenergie-nucleaire-francaise-dans-ses-raisons.html
-- Mort de Margaret Hamilton, la pionnière qui a forgé le terme d'ingénierie logicielle
-    Ars Technica : https://arstechnica.com/science/2026/10/r-i-p-margaret-hamilton-whose-code-saved-the-apollo-11-moon-landing/
-    Next.ink : https://next.ink/brief-article/margaret-hamilton-genie-de-lingenierie-logicielle-est-morte-a-90-ans/
-- Chiens renifleurs d'électronique : comment les « e-dogs » traquent le tantale
-    Next.ink : https://next.ink/260485/cles-usb-smartphones-les-e-dogs-flairent-le-tantale-pendant-des-perquisitions/
-
-Genere automatiquement par Culture G.</description>
-      <itunes:summary>OpenAI provoque la colère des mathématiciens en publiant plus de 700 théorèmes bruts, tandis qu'Ecosia abandonne l'IA française Mistral pour des modèles chinois. Décryptage également de la sortie de Haiku 5.5, de la disparition de la pionnière Margaret Hamilton et des chiens renifleurs de puces.
-
-Sources de cet episode :
-
-- OpenAI et les mathématiques : 722 théorèmes publiés, 3 rétractés et une fronde académique
-    Numerama : https://www.numerama.com/tech/2349233-ce-nest-pas-une-demonstration-derudition-mais-de-force-des-mathematiciens-appellent-au-boycott-dopenai-apres-son-nouveau-coup.html
-    Hacker News : https://github.com/openai/math/blob/main/history.md
-    Hacker News : https://twitter.com/danintheory/status/2108065033070789090
-    Hacker News : https://mathstodon.xyz/@tao/117395269325940185
-- Anthropic sort Haiku 5.5 : la bataille des modèles légers s'intensifie
-    Next.ink : https://next.ink/260659/chez-anthropic-haiku-5-5-prend-la-releve-des-petits-modeles-rapides/
-- Ecosia plaque le français Mistral pour des modèles chinois en open weights
-    Next.ink : https://next.ink/260759/ecosia-lache-mistral-et-se-tourne-vers-les-modeles-chinois/
-    Numerama : https://www.numerama.com/tech/2349811-lallemand-ecosia-lache-mistral-et-ose-evoquer-lenergie-nucleaire-francaise-dans-ses-raisons.html
-- Mort de Margaret Hamilton, la pionnière qui a forgé le terme d'ingénierie logicielle
-    Ars Technica : https://arstechnica.com/science/2026/10/r-i-p-margaret-hamilton-whose-code-saved-the-apollo-11-moon-landing/
-    Next.ink : https://next.ink/brief-article/margaret-hamilton-genie-de-lingenierie-logicielle-est-morte-a-90-ans/
-- Chiens renifleurs d'électronique : comment les « e-dogs » traquent le tantale
-    Next.ink : https://next.ink/260485/cles-usb-smartphones-les-e-dogs-flairent-le-tantale-pendant-des-perquisitions/
-
-Genere automatiquement par Culture G.</itunes:summary>
-      <itunes:subtitle>OpenAI provoque la colère des mathématiciens en publiant plus de 700 théorèmes bruts, tandis qu'Ecosia abandonne l'IA française Mistral pour des modèles chinois. Décryptage également de la sortie de Haiku 5.5, de la disparition de la pionnière Margaret Ha</itunes:subtitle>
-      <itunes:duration>00:15:43</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-      <itunes:episodeType>full</itunes:episodeType>
-      <enclosure url="https://scadagoal.github.io/culture-g/episodes/2026-10-09.mp3" length="7541037" type="audio/mpeg"/>
     </item>
   </channel>
 </rss>
