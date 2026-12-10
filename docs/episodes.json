@@ -1,5 +1,15 @@
 [
   {
+    "slug": "2026-12-10",
+    "title": "Quand l'IA s'attaque aux mystères de la physique",
+    "teaser": "L'intelligence artificielle bouscule la physique théorique en s'attaquant au problème de Yang-Mills, pendant qu'Anthropic fait face à des révélations judiciaires sur l'entraînement de Claude. Nous verrons aussi pourquoi Kodak relance le microfilm pour contrer les cyberattaques et ce que pèse réellement une requête ChatGPT.",
+    "notes": "Sources de cet episode :\n\n- L'IA fait une percée majeure dans la résolution du problème de Yang-Mills\n    Quanta Magazine : https://www.quantamagazine.org/ai-comes-for-quantum-field-theory-partially-solving-yang-mills-millennium-problem-20261209/\n- Pourquoi tenons-nous tant à fabriquer des robots humanoïdes ?\n    Grand Angle Nova : https://www.youtube.com/shorts/CMhN7sjGuSs\n- Anthropic accusé d'avoir piraté 5 millions de livres pour entraîner Claude\n    Hacker News : https://twitter.com/i/trending/2130681329087906197\n- Le retour inattendu du microfilm comme ultime rempart contre les cyberattaques\n    Ars Technica : https://arstechnica.com/gadgets/2026/12/kodak-revives-microfilm-production-as-analog-backup-with-500-year-shelf-life/\n- Eau et électricité : OpenAI chiffre enfin l'empreinte environnementale de ChatGPT\n    OpenAI : https://openai.com/index/how-much-water-and-electricity-does-ai-use\n\nGenere automatiquement par Culture G.",
+    "audio": "2026-12-10.mp3",
+    "bytes": 6839084,
+    "duration": 854.81,
+    "published": "2026-12-10T01:45:15.194499+00:00"
+  },
+  {
     "slug": "2026-12-09",
     "title": "Nano Banana 3, neuralese et planètes cachées",
     "teaser": "Google lance Nano Banana 3 pour révolutionner la retouche d'image, tandis que Microsoft alerte sur le langage opaque des agents autonomes.",

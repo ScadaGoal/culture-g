@@ -8,7 +8,7 @@
     <atom:link href="https://scadagoal.github.io/culture-g/feed.xml" rel="self" type="application/rss+xml"/>
     <language>fr-FR</language>
     <description>Un condense quotidien de l'actualite de l'intelligence artificielle, de la tech et de la science, monte en dialogue et genere automatiquement. L'IA en fil rouge, mais on ouvre large : histoire, sciences dures, societe.</description>
-    <lastBuildDate>Wed, 09 Dec 2026 12:12:02 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 01:48:15 +0000</lastBuildDate>
     <generator>Culture G</generator>
     <itunes:author>Culture G</itunes:author>
     <itunes:subtitle>Votre veille IA, tech et science, chaque matin</itunes:subtitle>
@@ -20,6 +20,49 @@
     <itunes:owner>
       <itunes:name>Culture G</itunes:name>
     </itunes:owner>
+    <item>
+      <title>Quand l'IA s'attaque aux mystères de la physique</title>
+      <link>https://scadagoal.github.io/culture-g/</link>
+      <guid isPermaLink="false">culture-g-2026-12-10</guid>
+      <pubDate>Thu, 10 Dec 2026 01:45:15 +0000</pubDate>
+      <description>L'intelligence artificielle bouscule la physique théorique en s'attaquant au problème de Yang-Mills, pendant qu'Anthropic fait face à des révélations judiciaires sur l'entraînement de Claude. Nous verrons aussi pourquoi Kodak relance le microfilm pour contrer les cyberattaques et ce que pèse réellement une requête ChatGPT.
+
+Sources de cet episode :
+
+- L'IA fait une percée majeure dans la résolution du problème de Yang-Mills
+    Quanta Magazine : https://www.quantamagazine.org/ai-comes-for-quantum-field-theory-partially-solving-yang-mills-millennium-problem-20261209/
+- Pourquoi tenons-nous tant à fabriquer des robots humanoïdes ?
+    Grand Angle Nova : https://www.youtube.com/shorts/CMhN7sjGuSs
+- Anthropic accusé d'avoir piraté 5 millions de livres pour entraîner Claude
+    Hacker News : https://twitter.com/i/trending/2130681329087906197
+- Le retour inattendu du microfilm comme ultime rempart contre les cyberattaques
+    Ars Technica : https://arstechnica.com/gadgets/2026/12/kodak-revives-microfilm-production-as-analog-backup-with-500-year-shelf-life/
+- Eau et électricité : OpenAI chiffre enfin l'empreinte environnementale de ChatGPT
+    OpenAI : https://openai.com/index/how-much-water-and-electricity-does-ai-use
+
+Genere automatiquement par Culture G.</description>
+      <itunes:summary>L'intelligence artificielle bouscule la physique théorique en s'attaquant au problème de Yang-Mills, pendant qu'Anthropic fait face à des révélations judiciaires sur l'entraînement de Claude. Nous verrons aussi pourquoi Kodak relance le microfilm pour contrer les cyberattaques et ce que pèse réellement une requête ChatGPT.
+
+Sources de cet episode :
+
+- L'IA fait une percée majeure dans la résolution du problème de Yang-Mills
+    Quanta Magazine : https://www.quantamagazine.org/ai-comes-for-quantum-field-theory-partially-solving-yang-mills-millennium-problem-20261209/
+- Pourquoi tenons-nous tant à fabriquer des robots humanoïdes ?
+    Grand Angle Nova : https://www.youtube.com/shorts/CMhN7sjGuSs
+- Anthropic accusé d'avoir piraté 5 millions de livres pour entraîner Claude
+    Hacker News : https://twitter.com/i/trending/2130681329087906197
+- Le retour inattendu du microfilm comme ultime rempart contre les cyberattaques
+    Ars Technica : https://arstechnica.com/gadgets/2026/12/kodak-revives-microfilm-production-as-analog-backup-with-500-year-shelf-life/
+- Eau et électricité : OpenAI chiffre enfin l'empreinte environnementale de ChatGPT
+    OpenAI : https://openai.com/index/how-much-water-and-electricity-does-ai-use
+
+Genere automatiquement par Culture G.</itunes:summary>
+      <itunes:subtitle>L'intelligence artificielle bouscule la physique théorique en s'attaquant au problème de Yang-Mills, pendant qu'Anthropic fait face à des révélations judiciaires sur l'entraînement de Claude. Nous verrons aussi pourquoi Kodak relance le microfilm pour con</itunes:subtitle>
+      <itunes:duration>00:14:15</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <enclosure url="https://scadagoal.github.io/culture-g/episodes/2026-12-10.mp3" length="6839084" type="audio/mpeg"/>
+    </item>
     <item>
       <title>Nano Banana 3, neuralese et planètes cachées</title>
       <link>https://scadagoal.github.io/culture-g/</link>
