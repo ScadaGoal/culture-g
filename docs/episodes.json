@@ -1,5 +1,15 @@
 [
   {
+    "slug": "2026-12-11",
+    "title": "L'IA décode le vivant : des kinases aux ondes du cerveau",
+    "teaser": "DeepMind et OpenAI accélèrent brutalement l'analyse moléculaire tandis que Meta unifie l'écoute des signaux cérébraux. Du décryptage des effets de l'Ozempic sur Reddit au vol d'un Mirage boosté à l'IA, tour d'horizon des avancées du jour.",
+    "notes": "Sources de cet episode :\n\n- La biologie moléculaire accélérée par l'IA : DeepMind et OpenAI cartographient le vivant\n    Google DeepMind : https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/\n    OpenAI : https://openai.com/index/reconstructing-molecular-structures-with-ai\n- Pharmacovigilance participative : l'IA découvre des effets secondaires de l'Ozempic sur Reddit\n    ScienceDaily : https://www.sciencedaily.com/releases/2026/12/261209015451.htm\n- Projet HypAIRion : premier vol d'un Mirage 2000D avec une IA embarquée à Mont-de-Marsan\n    Numerama : https://www.numerama.com/tech/2397187-un-avion-de-1990-pour-preparer-la-guerre-de-2040-lia-militaire-francaise-decolle-a-mont-de-marsan.html\n- Universal Brain Model : Meta publie un encodeur unifié entraîné sur 113 000 heures d'ondes cérébrales\n    Hacker News : https://github.com/facebookresearch/universal-brain\n- Astronomie : découverte de la toute première « planète disparue » aux confins de l'espace\n    ScienceDaily : https://www.sciencedaily.com/releases/2026/12/261209060225.htm\n\nGenere automatiquement par Culture G.",
+    "audio": "2026-12-11.mp3",
+    "bytes": 5828012,
+    "duration": 728.44,
+    "published": "2026-12-11T01:48:02.973164+00:00"
+  },
+  {
     "slug": "2026-12-10",
     "title": "Quand l'IA s'attaque aux mystères de la physique",
     "teaser": "L'intelligence artificielle bouscule la physique théorique en s'attaquant au problème de Yang-Mills, pendant qu'Anthropic fait face à des révélations judiciaires sur l'entraînement de Claude. Nous verrons aussi pourquoi Kodak relance le microfilm pour contrer les cyberattaques et ce que pèse réellement une requête ChatGPT.",
@@ -538,15 +548,5 @@
     "bytes": 5869677,
     "duration": 733.6509583333333,
     "published": "2026-10-12T06:22:05.658111+00:00"
-  },
-  {
-    "slug": "2026-10-11",
-    "title": "IA et rétro-ingénierie, raccourci pour la fusion et mystère martien",
-    "teaser": "Un outil open source met le décorticage de logiciels à la portée de tous grâce aux modèles de langage, tandis qu'à Princeton, des physiciens découvrent une nouvelle voie vers la fusion nucléaire. Retour aussi sur le nuage géant de Mars et sur une faille informatique danoise embarrassante.",
-    "notes": "Sources de cet episode :\n\n- REA : l'outil open source qui met la rétro-ingénierie logicielle à la portée de tous grâce aux LLM\n    Numerama : https://www.numerama.com/tech/2350773-decouvrez-comment-fonctionne-le-logiciel-massivement-partage-cet-outil-ia-veut-mettre-la-retro-ingenierie-a-la-portee-de-tous.html\n- Fusion nucléaire : le laboratoire de Princeton trouve un raccourci inattendu\n    ScienceDaily : https://www.sciencedaily.com/releases/2026/10/261008005242.htm\n- Le nuage géant de Mars : une physique atmosphérique unique dans le Système solaire\n    Numerama : https://www.numerama.com/sciences/2349127-sur-mars-cet-etrange-nuage-est-du-a-un-phenomene-physique-unique-dans-le-systeme-solaire.html\n- Cybersécurité : quand le mot de passe « 123456 » paralyse les données de santé danoises\n    Hacker News : https://cphpost.dk/2026-10-10/news/round-up/123456-password-used-in-massive-danish-cpr-data-breach/\n\nGenere automatiquement par Culture G.",
-    "audio": "2026-10-11.mp3",
-    "bytes": 7201773,
-    "duration": 900.16,
-    "published": "2026-10-11T05:59:25.956722+00:00"
   }
 ]

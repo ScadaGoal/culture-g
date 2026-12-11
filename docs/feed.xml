@@ -8,7 +8,7 @@
     <atom:link href="https://scadagoal.github.io/culture-g/feed.xml" rel="self" type="application/rss+xml"/>
     <language>fr-FR</language>
     <description>Un condense quotidien de l'actualite de l'intelligence artificielle, de la tech et de la science, monte en dialogue et genere automatiquement. L'IA en fil rouge, mais on ouvre large : histoire, sciences dures, societe.</description>
-    <lastBuildDate>Thu, 10 Dec 2026 01:48:15 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 01:50:25 +0000</lastBuildDate>
     <generator>Culture G</generator>
     <itunes:author>Culture G</itunes:author>
     <itunes:subtitle>Votre veille IA, tech et science, chaque matin</itunes:subtitle>
@@ -20,6 +20,51 @@
     <itunes:owner>
       <itunes:name>Culture G</itunes:name>
     </itunes:owner>
+    <item>
+      <title>L'IA décode le vivant : des kinases aux ondes du cerveau</title>
+      <link>https://scadagoal.github.io/culture-g/</link>
+      <guid isPermaLink="false">culture-g-2026-12-11</guid>
+      <pubDate>Fri, 11 Dec 2026 01:48:02 +0000</pubDate>
+      <description>DeepMind et OpenAI accélèrent brutalement l'analyse moléculaire tandis que Meta unifie l'écoute des signaux cérébraux. Du décryptage des effets de l'Ozempic sur Reddit au vol d'un Mirage boosté à l'IA, tour d'horizon des avancées du jour.
+
+Sources de cet episode :
+
+- La biologie moléculaire accélérée par l'IA : DeepMind et OpenAI cartographient le vivant
+    Google DeepMind : https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/
+    OpenAI : https://openai.com/index/reconstructing-molecular-structures-with-ai
+- Pharmacovigilance participative : l'IA découvre des effets secondaires de l'Ozempic sur Reddit
+    ScienceDaily : https://www.sciencedaily.com/releases/2026/12/261209015451.htm
+- Projet HypAIRion : premier vol d'un Mirage 2000D avec une IA embarquée à Mont-de-Marsan
+    Numerama : https://www.numerama.com/tech/2397187-un-avion-de-1990-pour-preparer-la-guerre-de-2040-lia-militaire-francaise-decolle-a-mont-de-marsan.html
+- Universal Brain Model : Meta publie un encodeur unifié entraîné sur 113 000 heures d'ondes cérébrales
+    Hacker News : https://github.com/facebookresearch/universal-brain
+- Astronomie : découverte de la toute première « planète disparue » aux confins de l'espace
+    ScienceDaily : https://www.sciencedaily.com/releases/2026/12/261209060225.htm
+
+Genere automatiquement par Culture G.</description>
+      <itunes:summary>DeepMind et OpenAI accélèrent brutalement l'analyse moléculaire tandis que Meta unifie l'écoute des signaux cérébraux. Du décryptage des effets de l'Ozempic sur Reddit au vol d'un Mirage boosté à l'IA, tour d'horizon des avancées du jour.
+
+Sources de cet episode :
+
+- La biologie moléculaire accélérée par l'IA : DeepMind et OpenAI cartographient le vivant
+    Google DeepMind : https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/
+    OpenAI : https://openai.com/index/reconstructing-molecular-structures-with-ai
+- Pharmacovigilance participative : l'IA découvre des effets secondaires de l'Ozempic sur Reddit
+    ScienceDaily : https://www.sciencedaily.com/releases/2026/12/261209015451.htm
+- Projet HypAIRion : premier vol d'un Mirage 2000D avec une IA embarquée à Mont-de-Marsan
+    Numerama : https://www.numerama.com/tech/2397187-un-avion-de-1990-pour-preparer-la-guerre-de-2040-lia-militaire-francaise-decolle-a-mont-de-marsan.html
+- Universal Brain Model : Meta publie un encodeur unifié entraîné sur 113 000 heures d'ondes cérébrales
+    Hacker News : https://github.com/facebookresearch/universal-brain
+- Astronomie : découverte de la toute première « planète disparue » aux confins de l'espace
+    ScienceDaily : https://www.sciencedaily.com/releases/2026/12/261209060225.htm
+
+Genere automatiquement par Culture G.</itunes:summary>
+      <itunes:subtitle>DeepMind et OpenAI accélèrent brutalement l'analyse moléculaire tandis que Meta unifie l'écoute des signaux cérébraux. Du décryptage des effets de l'Ozempic sur Reddit au vol d'un Mirage boosté à l'IA, tour d'horizon des avancées du jour.</itunes:subtitle>
+      <itunes:duration>00:12:08</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <enclosure url="https://scadagoal.github.io/culture-g/episodes/2026-12-11.mp3" length="5828012" type="audio/mpeg"/>
+    </item>
     <item>
       <title>Quand l'IA s'attaque aux mystères de la physique</title>
       <link>https://scadagoal.github.io/culture-g/</link>
@@ -2499,45 +2544,6 @@ Genere automatiquement par Culture G.</itunes:summary>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
       <enclosure url="https://scadagoal.github.io/culture-g/episodes/2026-10-12.mp3" length="5869677" type="audio/mpeg"/>
-    </item>
-    <item>
-      <title>IA et rétro-ingénierie, raccourci pour la fusion et mystère martien</title>
-      <link>https://scadagoal.github.io/culture-g/</link>
-      <guid isPermaLink="false">culture-g-2026-10-11</guid>
-      <pubDate>Sun, 11 Oct 2026 05:59:25 +0000</pubDate>
-      <description>Un outil open source met le décorticage de logiciels à la portée de tous grâce aux modèles de langage, tandis qu'à Princeton, des physiciens découvrent une nouvelle voie vers la fusion nucléaire. Retour aussi sur le nuage géant de Mars et sur une faille informatique danoise embarrassante.
-
-Sources de cet episode :
-
-- REA : l'outil open source qui met la rétro-ingénierie logicielle à la portée de tous grâce aux LLM
-    Numerama : https://www.numerama.com/tech/2350773-decouvrez-comment-fonctionne-le-logiciel-massivement-partage-cet-outil-ia-veut-mettre-la-retro-ingenierie-a-la-portee-de-tous.html
-- Fusion nucléaire : le laboratoire de Princeton trouve un raccourci inattendu
-    ScienceDaily : https://www.sciencedaily.com/releases/2026/10/261008005242.htm
-- Le nuage géant de Mars : une physique atmosphérique unique dans le Système solaire
-    Numerama : https://www.numerama.com/sciences/2349127-sur-mars-cet-etrange-nuage-est-du-a-un-phenomene-physique-unique-dans-le-systeme-solaire.html
-- Cybersécurité : quand le mot de passe « 123456 » paralyse les données de santé danoises
-    Hacker News : https://cphpost.dk/2026-10-10/news/round-up/123456-password-used-in-massive-danish-cpr-data-breach/
-
-Genere automatiquement par Culture G.</description>
-      <itunes:summary>Un outil open source met le décorticage de logiciels à la portée de tous grâce aux modèles de langage, tandis qu'à Princeton, des physiciens découvrent une nouvelle voie vers la fusion nucléaire. Retour aussi sur le nuage géant de Mars et sur une faille informatique danoise embarrassante.
-
-Sources de cet episode :
-
-- REA : l'outil open source qui met la rétro-ingénierie logicielle à la portée de tous grâce aux LLM
-    Numerama : https://www.numerama.com/tech/2350773-decouvrez-comment-fonctionne-le-logiciel-massivement-partage-cet-outil-ia-veut-mettre-la-retro-ingenierie-a-la-portee-de-tous.html
-- Fusion nucléaire : le laboratoire de Princeton trouve un raccourci inattendu
-    ScienceDaily : https://www.sciencedaily.com/releases/2026/10/261008005242.htm
-- Le nuage géant de Mars : une physique atmosphérique unique dans le Système solaire
-    Numerama : https://www.numerama.com/sciences/2349127-sur-mars-cet-etrange-nuage-est-du-a-un-phenomene-physique-unique-dans-le-systeme-solaire.html
-- Cybersécurité : quand le mot de passe « 123456 » paralyse les données de santé danoises
-    Hacker News : https://cphpost.dk/2026-10-10/news/round-up/123456-password-used-in-massive-danish-cpr-data-breach/
-
-Genere automatiquement par Culture G.</itunes:summary>
-      <itunes:subtitle>Un outil open source met le décorticage de logiciels à la portée de tous grâce aux modèles de langage, tandis qu'à Princeton, des physiciens découvrent une nouvelle voie vers la fusion nucléaire. Retour aussi sur le nuage géant de Mars et sur une faille i</itunes:subtitle>
-      <itunes:duration>00:15:00</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-      <itunes:episodeType>full</itunes:episodeType>
-      <enclosure url="https://scadagoal.github.io/culture-g/episodes/2026-10-11.mp3" length="7201773" type="audio/mpeg"/>
     </item>
   </channel>
 </rss>
