@@ -1,5 +1,15 @@
 [
   {
+    "slug": "2026-12-12",
+    "title": "OpenAI lance GPT-6.3 Astra, l'IA bouscule les maths",
+    "teaser": "OpenAI dégaine son nouveau modèle phare GPT-6.3 Astra en cassant les prix d'exécution, pendant que les laboratoires résolvent en série des conjectures mathématiques centenaires. Au sommaire également : le sauvetage de Voyager 1 à 26 milliards de kilomètres, la bataille politique autour de l'open source et une manipulation invisible dans GitLab.",
+    "notes": "Sources de cet episode :\n\n- OpenAI dévoile GPT-6.3 Astra, son nouveau modèle flagship\n    OpenAI : https://openai.com/index/introducing-gpt-6-3-astra\n- L'IA provoque une avalanche de découvertes en mathématiques fondamentales\n    Quanta Magazine : https://www.quantamagazine.org/the-ai-avalanche-continues-to-sweep-over-math-20261211/\n- À 26 milliards de kilomètres, la NASA sauve Voyager 1 grâce à des archives de 1981\n    Numerama : https://www.numerama.com/sciences/2399747-a-26-milliards-de-km-la-nasa-sauve-voyager-1-en-ressortant-de-vieilles-archives-de-1981.html\n    Ars Technica : https://arstechnica.com/space/2026/12/voyager-1-stopped-communicating-so-nasa-tried-turning-it-off-and-on-again/\n- Tensions politiques aux États-Unis autour de l'interdiction potentielle de l'open-source en IA\n    Hacker News : https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants\n    Hacker News : https://twitter.com/franzbruckhoff/status/2130839147124519241\n- GitLab piégé avec des consignes invisibles destinées aux agents IA\n    Numerama : https://www.numerama.com/cyberguerre/2399673-jai-cru-a-une-attaque-un-developpeur-deniche-par-hasard-des-consignes-cachees-que-gitlab-adressait-aux-agents-ia-du-monde-entier.html\n\nGenere automatiquement par Culture G.",
+    "audio": "2026-12-12.mp3",
+    "bytes": 6151724,
+    "duration": 768.9,
+    "published": "2026-12-12T01:47:37.241862+00:00"
+  },
+  {
     "slug": "2026-12-11",
     "title": "L'IA décode le vivant : des kinases aux ondes du cerveau",
     "teaser": "DeepMind et OpenAI accélèrent brutalement l'analyse moléculaire tandis que Meta unifie l'écoute des signaux cérébraux. Du décryptage des effets de l'Ozempic sur Reddit au vol d'un Mirage boosté à l'IA, tour d'horizon des avancées du jour.",
@@ -538,15 +548,5 @@
     "bytes": 6630957,
     "duration": 828.8,
     "published": "2026-10-13T07:23:01.260927+00:00"
-  },
-  {
-    "slug": "2026-10-12",
-    "title": "Mistral Large 4, le tournant Math 2.0 et le secret de l'œil",
-    "teaser": "Mistral AI et OpenAI franchissent un cap sur le raisonnement formel pendant que les mathématiques basculent dans une nouvelle ère. Au sommaire également : le logiciel d'Anduril pour militariser l'industrie, une découverte anatomique inattendue sur l'œil et l'étrange dérive d'une cafetière connectée.",
-    "notes": "Sources de cet episode :\n\n- Mistral Large 4 et percées mathématiques d'OpenAI : la nouvelle vague des modèles de raisonnement\n    Numerama : https://www.numerama.com/tech/2350633-percees-mathematiques-dopenai-modele-mistral-large-4-et-orange-home-cinema-le-recap-tech-de-la-semaine.html\n    Hacker News : https://teorth.github.io/tao-web/slides/math-2-0-caltech-2026.pdf\n- ArsenalOS : quand la défense américaine confie la gestion de ses usines à l'IA\n    Numerama : https://www.numerama.com/tech/2350475-les-usines-se-battent-contre-des-usines-cest-quoi-arsenalos-le-logiciel-danduril-qui-doit-piloter-la-production-darmes-americaines.html\n- Découverte en biologie : le système de nettoyage inédit de l'œil humain\n    ScienceDaily : https://www.sciencedaily.com/releases/2026/10/261008005254.htm\n- L'anecdote tech : quand une cafetière connectée génère un téraoctet de données\n    Numerama : https://www.numerama.com/cyberguerre/2350667-une-cafetiere-connectee-qui-envoie-un-teraoctet-de-donnees-58-fausses-boutiques-pokemon-et-openai-accusee-de-represailles-contre-ses-chercheurs-en-securite-on-vous-raconte-la-semaine-cyberguerre.html\n\nGenere automatiquement par Culture G.",
-    "audio": "2026-10-12.mp3",
-    "bytes": 5869677,
-    "duration": 733.6509583333333,
-    "published": "2026-10-12T06:22:05.658111+00:00"
   }
 ]
