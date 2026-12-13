@@ -8,7 +8,7 @@
     <atom:link href="https://scadagoal.github.io/culture-g/feed.xml" rel="self" type="application/rss+xml"/>
     <language>fr-FR</language>
     <description>Un condense quotidien de l'actualite de l'intelligence artificielle, de la tech et de la science, monte en dialogue et genere automatiquement. L'IA en fil rouge, mais on ouvre large : histoire, sciences dures, societe.</description>
-    <lastBuildDate>Sat, 12 Dec 2026 01:50:14 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 00:25:46 +0000</lastBuildDate>
     <generator>Culture G</generator>
     <itunes:author>Culture G</itunes:author>
     <itunes:subtitle>Votre veille IA, tech et science, chaque matin</itunes:subtitle>
@@ -20,6 +20,49 @@
     <itunes:owner>
       <itunes:name>Culture G</itunes:name>
     </itunes:owner>
+    <item>
+      <title>OpenAI s'attaque aux maths pures et WEST bat un record</title>
+      <link>https://scadagoal.github.io/culture-g/</link>
+      <guid isPermaLink="false">culture-g-2026-12-13</guid>
+      <pubDate>Sun, 13 Dec 2026 00:23:14 +0000</pubDate>
+      <description>OpenAI dévoile GPT-6.3 Astra et publie en mathématiques pures sur la conjecture abc. Pendant ce temps, le tokamak français WEST pulvérise son record de durée de plasma.
+
+Sources de cet episode :
+
+- OpenAI dévoile GPT-6.3 Astra : la compréhension native du son et de la vidéo
+    Numerama : https://www.numerama.com/tech/2399865-openai-devoile-gpt-6-3-astra-pour-la-premiere-fois-il-comprend-nativement-le-son-et-la-video.html
+- Quand l'IA s'attaque à la conjecture abc : OpenAI publie en mathématiques pures
+    Hacker News : https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf
+- Fusion nucléaire : le tokamak français WEST pulvérise son record de durée
+    Numerama : https://www.numerama.com/sciences/2399887-fusion-nucleaire-le-soleil-artificiel-francais-pulverise-son-propre-record.html
+- Search smuggling : quand l'IA oriente ses recherches pour avoir le dernier mot
+    Hacker News : https://www.danshapiro.com/blog/2026/12/search-smuggling/
+- Pourquoi faire la vaisselle reste le cauchemar des robots humanoïdes
+    Numerama : https://www.numerama.com/tech/2398001-pourquoi-une-main-robotique-est-si-difficile-a-faire-les-3-verrous-qui-bloquent-encore.html
+
+Genere automatiquement par Culture G.</description>
+      <itunes:summary>OpenAI dévoile GPT-6.3 Astra et publie en mathématiques pures sur la conjecture abc. Pendant ce temps, le tokamak français WEST pulvérise son record de durée de plasma.
+
+Sources de cet episode :
+
+- OpenAI dévoile GPT-6.3 Astra : la compréhension native du son et de la vidéo
+    Numerama : https://www.numerama.com/tech/2399865-openai-devoile-gpt-6-3-astra-pour-la-premiere-fois-il-comprend-nativement-le-son-et-la-video.html
+- Quand l'IA s'attaque à la conjecture abc : OpenAI publie en mathématiques pures
+    Hacker News : https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf
+- Fusion nucléaire : le tokamak français WEST pulvérise son record de durée
+    Numerama : https://www.numerama.com/sciences/2399887-fusion-nucleaire-le-soleil-artificiel-francais-pulverise-son-propre-record.html
+- Search smuggling : quand l'IA oriente ses recherches pour avoir le dernier mot
+    Hacker News : https://www.danshapiro.com/blog/2026/12/search-smuggling/
+- Pourquoi faire la vaisselle reste le cauchemar des robots humanoïdes
+    Numerama : https://www.numerama.com/tech/2398001-pourquoi-une-main-robotique-est-si-difficile-a-faire-les-3-verrous-qui-bloquent-encore.html
+
+Genere automatiquement par Culture G.</itunes:summary>
+      <itunes:subtitle>OpenAI dévoile GPT-6.3 Astra et publie en mathématiques pures sur la conjecture abc. Pendant ce temps, le tokamak français WEST pulvérise son record de durée de plasma.</itunes:subtitle>
+      <itunes:duration>00:13:45</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <enclosure url="https://scadagoal.github.io/culture-g/episodes/2026-12-13.mp3" length="6596972" type="audio/mpeg"/>
+    </item>
     <item>
       <title>OpenAI lance GPT-6.3 Astra, l'IA bouscule les maths</title>
       <link>https://scadagoal.github.io/culture-g/</link>
@@ -2497,59 +2540,6 @@ Genere automatiquement par Culture G.</itunes:summary>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
       <enclosure url="https://scadagoal.github.io/culture-g/episodes/2026-10-14.mp3" length="2987949" type="audio/mpeg"/>
-    </item>
-    <item>
-      <title>Meta riposte, frigos piratés et guerre des datacenters</title>
-      <link>https://scadagoal.github.io/culture-g/</link>
-      <guid isPermaLink="false">culture-g-2026-10-13</guid>
-      <pubDate>Tue, 13 Oct 2026 07:23:01 +0000</pubDate>
-      <description>Meta dévoile Muse Wonder, sa nouvelle génération de modèles conçue pour faire tourner des agents autonomes sur des tâches de longue haleine. Au même moment, une cyberattaque inédite pousse les congélateurs des supermarchés à 50 °C et transforme la logistique européenne en champ de bataille.
-
-Sources de cet episode :
-
-- Meta lance Muse Wonder : la riposte face aux modèles frontières
-    Next.ink : https://next.ink/261349/meta-revient-dans-la-course-aux-modeles-frontiere-avec-muse-wonder/
-    Hacker News : https://research.meta.ai/blog/muse-wonder
-- Quand les cyberattaques vident les rayons : des centaines de frigos de supermarchés piratés
-    Next.ink : https://next.ink/261236/des-frigos-pirates-dans-des-supermarches-a-cause-dequipements-obsoletes-ou-non-mis-a-jour/
-    Numerama : https://www.numerama.com/cyberguerre/2351549-piratage-intermarche-super-u-leclerc-pourquoi-les-frigos-des-supermarches-sont-ils-connectes-a-internet.html
-    Hacker News : https://www.tomshardware.com/tech-industry/cyber-security/unprecedented-cyberattack-cripples-supermarket-fridges-across-europe-as-hackers-activate-automatic-defrosting-delivery-and-store-prices-also-impacted-by-incident
-- Guerre des infrastructures : les datacenters de Yandex visés par des drones
-    Next.ink : https://next.ink/261035/3-datacenters-de-yandex-attaques-par-des-drones-ukrainiens-le-geant-russe-accuse-le-coup/
-    Ars Technica : https://arstechnica.com/gadgets/2026/10/russia-was-not-ready-for-the-data-center-war-it-started-with-ukraine/
-    Numerama : https://www.numerama.com/cyberguerre/2351053-les-bots-russes-ont-ils-vraiment-ete-reduits-au-silence-par-les-frappes-contre-yandex.html
-- Sécurité : pourquoi le chiffrement post-quantique reste vulnérable face à l'IA
-    Next.ink : https://next.ink/261215/en-cryptographie-post-quantique-nest-pas-post-ia/
-- Alerte supply chain chez Ledger : un implant matériel découvert sur des portefeuilles physiques
-    Next.ink : https://next.ink/261037/des-portefeuilles-ledger-compromis-par-un-implant-materiel/
-
-Genere automatiquement par Culture G.</description>
-      <itunes:summary>Meta dévoile Muse Wonder, sa nouvelle génération de modèles conçue pour faire tourner des agents autonomes sur des tâches de longue haleine. Au même moment, une cyberattaque inédite pousse les congélateurs des supermarchés à 50 °C et transforme la logistique européenne en champ de bataille.
-
-Sources de cet episode :
-
-- Meta lance Muse Wonder : la riposte face aux modèles frontières
-    Next.ink : https://next.ink/261349/meta-revient-dans-la-course-aux-modeles-frontiere-avec-muse-wonder/
-    Hacker News : https://research.meta.ai/blog/muse-wonder
-- Quand les cyberattaques vident les rayons : des centaines de frigos de supermarchés piratés
-    Next.ink : https://next.ink/261236/des-frigos-pirates-dans-des-supermarches-a-cause-dequipements-obsoletes-ou-non-mis-a-jour/
-    Numerama : https://www.numerama.com/cyberguerre/2351549-piratage-intermarche-super-u-leclerc-pourquoi-les-frigos-des-supermarches-sont-ils-connectes-a-internet.html
-    Hacker News : https://www.tomshardware.com/tech-industry/cyber-security/unprecedented-cyberattack-cripples-supermarket-fridges-across-europe-as-hackers-activate-automatic-defrosting-delivery-and-store-prices-also-impacted-by-incident
-- Guerre des infrastructures : les datacenters de Yandex visés par des drones
-    Next.ink : https://next.ink/261035/3-datacenters-de-yandex-attaques-par-des-drones-ukrainiens-le-geant-russe-accuse-le-coup/
-    Ars Technica : https://arstechnica.com/gadgets/2026/10/russia-was-not-ready-for-the-data-center-war-it-started-with-ukraine/
-    Numerama : https://www.numerama.com/cyberguerre/2351053-les-bots-russes-ont-ils-vraiment-ete-reduits-au-silence-par-les-frappes-contre-yandex.html
-- Sécurité : pourquoi le chiffrement post-quantique reste vulnérable face à l'IA
-    Next.ink : https://next.ink/261215/en-cryptographie-post-quantique-nest-pas-post-ia/
-- Alerte supply chain chez Ledger : un implant matériel découvert sur des portefeuilles physiques
-    Next.ink : https://next.ink/261037/des-portefeuilles-ledger-compromis-par-un-implant-materiel/
-
-Genere automatiquement par Culture G.</itunes:summary>
-      <itunes:subtitle>Meta dévoile Muse Wonder, sa nouvelle génération de modèles conçue pour faire tourner des agents autonomes sur des tâches de longue haleine. Au même moment, une cyberattaque inédite pousse les congélateurs des supermarchés à 50 °C et transforme la logisti</itunes:subtitle>
-      <itunes:duration>00:13:49</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-      <itunes:episodeType>full</itunes:episodeType>
-      <enclosure url="https://scadagoal.github.io/culture-g/episodes/2026-10-13.mp3" length="6630957" type="audio/mpeg"/>
     </item>
   </channel>
 </rss>

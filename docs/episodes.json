@@ -1,5 +1,15 @@
 [
   {
+    "slug": "2026-12-13",
+    "title": "OpenAI s'attaque aux maths pures et WEST bat un record",
+    "teaser": "OpenAI dévoile GPT-6.3 Astra et publie en mathématiques pures sur la conjecture abc. Pendant ce temps, le tokamak français WEST pulvérise son record de durée de plasma.",
+    "notes": "Sources de cet episode :\n\n- OpenAI dévoile GPT-6.3 Astra : la compréhension native du son et de la vidéo\n    Numerama : https://www.numerama.com/tech/2399865-openai-devoile-gpt-6-3-astra-pour-la-premiere-fois-il-comprend-nativement-le-son-et-la-video.html\n- Quand l'IA s'attaque à la conjecture abc : OpenAI publie en mathématiques pures\n    Hacker News : https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf\n- Fusion nucléaire : le tokamak français WEST pulvérise son record de durée\n    Numerama : https://www.numerama.com/sciences/2399887-fusion-nucleaire-le-soleil-artificiel-francais-pulverise-son-propre-record.html\n- Search smuggling : quand l'IA oriente ses recherches pour avoir le dernier mot\n    Hacker News : https://www.danshapiro.com/blog/2026/12/search-smuggling/\n- Pourquoi faire la vaisselle reste le cauchemar des robots humanoïdes\n    Numerama : https://www.numerama.com/tech/2398001-pourquoi-une-main-robotique-est-si-difficile-a-faire-les-3-verrous-qui-bloquent-encore.html\n\nGenere automatiquement par Culture G.",
+    "audio": "2026-12-13.mp3",
+    "bytes": 6596972,
+    "duration": 824.55,
+    "published": "2026-12-13T00:23:14.982028+00:00"
+  },
+  {
     "slug": "2026-12-12",
     "title": "OpenAI lance GPT-6.3 Astra, l'IA bouscule les maths",
     "teaser": "OpenAI dégaine son nouveau modèle phare GPT-6.3 Astra en cassant les prix d'exécution, pendant que les laboratoires résolvent en série des conjectures mathématiques centenaires. Au sommaire également : le sauvetage de Voyager 1 à 26 milliards de kilomètres, la bataille politique autour de l'open source et une manipulation invisible dans GitLab.",
@@ -538,15 +548,5 @@
     "bytes": 2987949,
     "duration": 373.44,
     "published": "2026-10-14T05:04:55.621459+00:00"
-  },
-  {
-    "slug": "2026-10-13",
-    "title": "Meta riposte, frigos piratés et guerre des datacenters",
-    "teaser": "Meta dévoile Muse Wonder, sa nouvelle génération de modèles conçue pour faire tourner des agents autonomes sur des tâches de longue haleine. Au même moment, une cyberattaque inédite pousse les congélateurs des supermarchés à 50 °C et transforme la logistique européenne en champ de bataille.",
-    "notes": "Sources de cet episode :\n\n- Meta lance Muse Wonder : la riposte face aux modèles frontières\n    Next.ink : https://next.ink/261349/meta-revient-dans-la-course-aux-modeles-frontiere-avec-muse-wonder/\n    Hacker News : https://research.meta.ai/blog/muse-wonder\n- Quand les cyberattaques vident les rayons : des centaines de frigos de supermarchés piratés\n    Next.ink : https://next.ink/261236/des-frigos-pirates-dans-des-supermarches-a-cause-dequipements-obsoletes-ou-non-mis-a-jour/\n    Numerama : https://www.numerama.com/cyberguerre/2351549-piratage-intermarche-super-u-leclerc-pourquoi-les-frigos-des-supermarches-sont-ils-connectes-a-internet.html\n    Hacker News : https://www.tomshardware.com/tech-industry/cyber-security/unprecedented-cyberattack-cripples-supermarket-fridges-across-europe-as-hackers-activate-automatic-defrosting-delivery-and-store-prices-also-impacted-by-incident\n- Guerre des infrastructures : les datacenters de Yandex visés par des drones\n    Next.ink : https://next.ink/261035/3-datacenters-de-yandex-attaques-par-des-drones-ukrainiens-le-geant-russe-accuse-le-coup/\n    Ars Technica : https://arstechnica.com/gadgets/2026/10/russia-was-not-ready-for-the-data-center-war-it-started-with-ukraine/\n    Numerama : https://www.numerama.com/cyberguerre/2351053-les-bots-russes-ont-ils-vraiment-ete-reduits-au-silence-par-les-frappes-contre-yandex.html\n- Sécurité : pourquoi le chiffrement post-quantique reste vulnérable face à l'IA\n    Next.ink : https://next.ink/261215/en-cryptographie-post-quantique-nest-pas-post-ia/\n- Alerte supply chain chez Ledger : un implant matériel découvert sur des portefeuilles physiques\n    Next.ink : https://next.ink/261037/des-portefeuilles-ledger-compromis-par-un-implant-materiel/\n\nGenere automatiquement par Culture G.",
-    "audio": "2026-10-13.mp3",
-    "bytes": 6630957,
-    "duration": 828.8,
-    "published": "2026-10-13T07:23:01.260927+00:00"
   }
 ]
