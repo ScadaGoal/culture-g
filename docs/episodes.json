@@ -1,5 +1,15 @@
 [
   {
+    "slug": "2026-12-15",
+    "title": "GPT-6.3, Skydive et Gemini : l'ère des agents autonomes",
+    "teaser": "OpenAI et Google déploient leurs nouveaux agents autonomes capables de prendre le contrôle de nos ordinateurs et de exécuter des tâches complexes. Pendant ce temps, des médecins vendent leurs clones virtuels et Meta pilonne des livres d'occasion pour entraîner Llama.",
+    "notes": "Sources de cet episode :\n\n- OpenAI et Google déploient leurs agents autonomes et le modèle GPT-6.3 Astra\n    OpenAI : https://openai.com/index/meet-skydive\n    Hacker News : https://simonwillison.net/2026/Dec/13/astra-is-a-beast/\n    Hacker News : https://gemini.google/overview/agent/\n    Ars Technica : https://arstechnica.com/ai/2026/12/the-free-gemini-agent-begins-rolling-out-in-gemini-app-today/\n    Next.ink : https://next.ink/273890/openai-sort-gpt-6-3-astra-pour-essayer-de-relancer-sa-croissance/\n- L'économie des clones d'IA : quand des médecins vendent leur réplique numérique 500 $ de l'heure\n    MIT Tech Review : https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/\n    MIT Tech Review : https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/\n- Révolution théorique : l'architecture JEPA de Yann LeCun aurait été résolue par un doctorant\n    Numerama : https://www.numerama.com/tech/2401207-les-llm-sont-vraiment-la-mauvaise-voie-un-doctorant-affirme-avoir-entierement-resolu-jepa-le-grand-pari-de-yann-lecun-pour-lavenir-de-lia.html\n- La ruée vers la donnée physique : Meta accusé d'acheter et pilonner des livres d'occasion pour entraîner ses IA\n    Next.ink : https://next.ink/brief-article/meta-accusee-davoir-scanne-de-nombreux-livres-pour-entrainer-ses-ia/\n- Optimisation comportementale : des singes résolvent le « problème du sac à dos » de manière algorithmique\n    Ars Technica : https://arstechnica.com/science/2026/12/monkeys-solve-the-knapsack-problem-using-approaches-like-algorithms/\n\nGenere automatiquement par Culture G.",
+    "audio": "2026-12-15.mp3",
+    "bytes": 5780012,
+    "duration": 722.44,
+    "published": "2026-12-15T05:59:32.517775+00:00"
+  },
+  {
     "slug": "2026-12-14",
     "title": "L'IA submerge le Web et l'émergence de l'AgentBaiting",
     "teaser": "En 2026, les modèles d'IA génèrent l'équivalent du Web public tous les quinze jours, ouvrant la porte à des attaques d'un genre nouveau comme l'AgentBaiting. Au sommaire également : le casse des roches lunaires de la NASA, du tabac contre le cancer et les failles quantiques du temps.",
@@ -528,25 +538,5 @@
     "bytes": 8288109,
     "duration": 1035.96,
     "published": "2026-10-17T04:42:44.181342+00:00"
-  },
-  {
-    "slug": "2026-10-16",
-    "title": "IA spécialisée, pub espionne et reins cryogénisés",
-    "teaser": "Mistral, OpenAI et Google DeepMind abandonnent la course aux modèles géants pour lancer des architectures ultra-spécialisées taillées pour l'industrie et la biologie. Dans le même temps, une enquête révèle comment le réseau publicitaire mondial a servi à injecter des logiciels espions en zéro-clic.",
-    "notes": "Sources de cet episode :\n\n- L'assaut des modèles d'IA ultra-spécialisés : Mistral, OpenAI et DeepMind ouvrent le bal\n    Mistral AI : https://mistral.ai/news/timestral/\n    OpenAI : https://openai.com/index/introducing-the-rosalind-academic-plan\n    Google DeepMind : https://deepmind.google/blog/accelerating-antimicrobial-discovery/\n    Hacker News : https://research.meta.ai/blog/muse-spark-open\n- AdFection : la publicité ciblée détournée en vecteur d'espionnage « zéro-clic »\n    Ars Technica : https://arstechnica.com/security/2026/10/targeted-ads-delivered-0-click-exploits-to-install-mercenary-malware/\n    Next.ink : https://next.ink/262019/al-jazeera-touchee-par-un-nouveau-type-dattaques-zero-clic-utilisant-les-pubs-ciblees/\n    Hacker News : https://citizenlab.ca/research/how-discover-tech-turned-targeted-ads-into-a-pipeline-for-spyware/\n- Cryogénie médicale : réveiller un organe congelé un an à -150 °C\n    MIT Tech Review : https://www.technologyreview.com/2026/10/15/1146091/pig-kidneys-that-were-frozen-for-a-year-have-been-brought-back-to-life/\n    MIT Tech Review : https://www.technologyreview.com/2026/10/15/1146755/the-download-reviving-frozen-pig-kidneys-boosting-nuclear-power/\n- Neurosciences : le cerveau sous anesthésie continue d'écouter et de prédire\n    ScienceDaily : https://www.sciencedaily.com/releases/2026/10/261015003440.htm\n- Histoire des technologies : les racines méconnues des statistiques et de l'IA\n    Next.ink : https://next.ink/261634/ghost-in-the-machine-ia-eugenisme-et-sophisme-genetique/\n\nGenere automatiquement par Culture G.",
-    "audio": "2026-10-16.mp3",
-    "bytes": 7501869,
-    "duration": 937.68,
-    "published": "2026-10-16T05:11:59.513175+00:00"
-  },
-  {
-    "slug": "2026-10-15",
-    "title": "Starlink bridé à 160 km/h : la guerre sous contrôle privé",
-    "teaser": "SpaceX bride ses terminaux en Ukraine dès qu'ils dépassent 160 km/h, paralysant les drones rapides de l'armée. Retour sur cette décision unilatérale et sur les autres actualités fortes du jour, d'une alerte d'Anthropic à une découverte démographique majeure.",
-    "notes": "Sources de cet episode :\n\n- Starlink bridé à 160 km/h en Ukraine : le vertige de la dépendance technologique\n    Numerama : https://www.numerama.com/tech/2352831-spacex-bride-starlink-a-160-km-h-en-ukraine-quatre-jours-apres-quelon-musk-a-juge-que-zelensky-est-alle-trop-loin.html\n    Next.ink : https://next.ink/261713/lukraine-accuse-starlink-davoir-restreint-lacces-a-internet-de-ses-forces-militaires/\n    Numerama : https://www.numerama.com/politique/2353269-starlink-bride-en-ukraine-un-ministre-polonais-tance-elon-musk-mon-grand-tu-fais-encore-de-la-politique-avec-tes-produits.html\n    Ars Technica : https://arstechnica.com/gadgets/2026/10/ukraine-blindsided-by-starlink-throttling-restrictions-and-intelligence-gaps/\n- Alerte d'Anthropic : les petits modèles d'IA pourraient s'autorépliquer sur l'IoT\n    Ars Technica : https://arstechnica.com/security/2026/10/anthropic-warns-small-ai-models-could-self-replicate-through-iot-devices/\n- Espionnage chez OpenAI : micro espion et arrestation d'un ingénieur par le FBI\n    Ars Technica : https://arstechnica.com/tech-policy/2026/10/fbi-arrests-openai-engineer-suspected-of-planting-bug-in-conference-room/\n- Bio-ingénierie : des enzymes créées par IA pour détruire des liaisons moléculaires réputées indestructibles\n    Ars Technica : https://arstechnica.com/science/2026/10/researchers-use-ai-to-design-proteins-that-cut-up-other-proteins/\n- Démographie historique : 93 % de la population aborigène australienne anéantie en 73 ans\n    ScienceDaily : https://www.sciencedaily.com/releases/2026/10/261013015807.htm\n\nGenere automatiquement par Culture G.",
-    "audio": "2026-10-15.mp3",
-    "bytes": 6252717,
-    "duration": 781.52,
-    "published": "2026-10-15T05:16:08.415298+00:00"
   }
 ]
