@@ -8,7 +8,7 @@
     <atom:link href="https://scadagoal.github.io/culture-g/feed.xml" rel="self" type="application/rss+xml"/>
     <language>fr-FR</language>
     <description>Un condense quotidien de l'actualite de l'intelligence artificielle, de la tech et de la science, monte en dialogue et genere automatiquement. L'IA en fil rouge, mais on ouvre large : histoire, sciences dures, societe.</description>
-    <lastBuildDate>Thu, 17 Dec 2026 16:27:37 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 06:14:12 +0000</lastBuildDate>
     <generator>Culture G</generator>
     <itunes:author>Culture G</itunes:author>
     <itunes:subtitle>Votre veille IA, tech et science, chaque matin</itunes:subtitle>
@@ -20,6 +20,51 @@
     <itunes:owner>
       <itunes:name>Culture G</itunes:name>
     </itunes:owner>
+    <item>
+      <title>Mistral 5 en torrent et fronde chez les matheux</title>
+      <link>https://scadagoal.github.io/culture-g/</link>
+      <guid isPermaLink="false">culture-g-2026-12-18</guid>
+      <pubDate>Fri, 18 Dec 2026 06:10:34 +0000</pubDate>
+      <description>Mistral bouscule le secteur avec ses modeles Mistral 5 Nano et Flash partages en torrent, pendant que trois cents mathematiciens se levent contre les pretentions scientifiques d'Anthropic. Tour d'horizon d'une journee marquee par le retour du controle utilisateur chez Adobe et un braquage de puces record.
+
+Sources de cet episode :
+
+- Mistral 5 : le champion français dégaine ses versions Nano et Flash en torrent
+    Mistral AI : https://mistral.ai/news/mistral-5/
+    Numerama : https://www.numerama.com/tech/2403697-mistral-publie-deux-nouveaux-modeles-dia-en-torrent-258-go-et-63-go-a-telecharger.html
+- Hypothèse de Riemann : la fronde des mathématiciens contre Anthropic
+    Numerama : https://www.numerama.com/sciences/2403615-il-faut-que-ca-cesse-apres-lhypothese-de-riemann-plus-de-300-signataires-appellent-a-boycotter-le-mathematicien-danthropic.html
+- Trop d'IA tue l'IA : Adobe contraint d'ajouter un bouton de désactivation
+    Next.ink : https://next.ink/274638/apres-avoir-mis-de-lia-generative-partout-adobe-ajoute-un-bouton-pour-la-desactiver/
+- Braquage du siècle en Californie : 200 millions de dollars de GPU Nvidia dérobés
+    Ars Technica : https://arstechnica.com/tech-policy/2026/12/california-cops-arrest-cargo-thieves-accused-of-stealing-nvidia-chips-worth-200m/
+- Typographie au volant : quand le choix d'une police met en danger les automobilistes
+    Ars Technica : https://arstechnica.com/cars/2026/12/caution-that-typeface-could-be-hazardous-to-your-driving/
+
+Genere automatiquement par Culture G.</description>
+      <itunes:summary>Mistral bouscule le secteur avec ses modeles Mistral 5 Nano et Flash partages en torrent, pendant que trois cents mathematiciens se levent contre les pretentions scientifiques d'Anthropic. Tour d'horizon d'une journee marquee par le retour du controle utilisateur chez Adobe et un braquage de puces record.
+
+Sources de cet episode :
+
+- Mistral 5 : le champion français dégaine ses versions Nano et Flash en torrent
+    Mistral AI : https://mistral.ai/news/mistral-5/
+    Numerama : https://www.numerama.com/tech/2403697-mistral-publie-deux-nouveaux-modeles-dia-en-torrent-258-go-et-63-go-a-telecharger.html
+- Hypothèse de Riemann : la fronde des mathématiciens contre Anthropic
+    Numerama : https://www.numerama.com/sciences/2403615-il-faut-que-ca-cesse-apres-lhypothese-de-riemann-plus-de-300-signataires-appellent-a-boycotter-le-mathematicien-danthropic.html
+- Trop d'IA tue l'IA : Adobe contraint d'ajouter un bouton de désactivation
+    Next.ink : https://next.ink/274638/apres-avoir-mis-de-lia-generative-partout-adobe-ajoute-un-bouton-pour-la-desactiver/
+- Braquage du siècle en Californie : 200 millions de dollars de GPU Nvidia dérobés
+    Ars Technica : https://arstechnica.com/tech-policy/2026/12/california-cops-arrest-cargo-thieves-accused-of-stealing-nvidia-chips-worth-200m/
+- Typographie au volant : quand le choix d'une police met en danger les automobilistes
+    Ars Technica : https://arstechnica.com/cars/2026/12/caution-that-typeface-could-be-hazardous-to-your-driving/
+
+Genere automatiquement par Culture G.</itunes:summary>
+      <itunes:subtitle>Mistral bouscule le secteur avec ses modeles Mistral 5 Nano et Flash partages en torrent, pendant que trois cents mathematiciens se levent contre les pretentions scientifiques d'Anthropic. Tour d'horizon d'une journee marquee par le retour du controle uti</itunes:subtitle>
+      <itunes:duration>00:12:22</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <enclosure url="https://scadagoal.github.io/culture-g/episodes/2026-12-18.mp3" length="5939564" type="audio/mpeg"/>
+    </item>
     <item>
       <title>Gemini Titanium, l'œil d'Astra et le basculement du web</title>
       <link>https://scadagoal.github.io/culture-g/</link>
@@ -2456,45 +2501,6 @@ Genere automatiquement par Culture G.</itunes:summary>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
       <enclosure url="https://scadagoal.github.io/culture-g/episodes/2026-10-20.mp3" length="7326189" type="audio/mpeg"/>
-    </item>
-    <item>
-      <title>Arcadia contre Palantir et le jour-lumière de Voyager 1</title>
-      <link>https://scadagoal.github.io/culture-g/</link>
-      <guid isPermaLink="false">culture-g-2026-10-19</guid>
-      <pubDate>Mon, 19 Oct 2026 04:56:24 +0000</pubDate>
-      <description>La France lance Arcadia, son IA de commandement militaire pour s'émanciper du géant américain Palantir. Au même moment, la sonde Voyager 1 franchit le seuil mythique du jour-lumière à près de 26 milliards de kilomètres de la Terre.
-
-Sources de cet episode :
-
-- Arcadia : la France lance son IA de commandement militaire face à Palantir
-    Numerama : https://www.numerama.com/tech/2351643-je-pense-quil-faut-refuser-de-dependre-de-solutions-americaines-avec-arcadia-la-france-mise-sur-son-ia-de-commandement-pour-echapper-a-lamericain-palantir.html
-- Voyager 1 : la sonde spatiale franchit le seuil mythique du « jour-lumière »
-    Numerama : https://www.numerama.com/sciences/2352555-le-decompte-final-a-commence-voyager-1-va-franchir-une-distance-si-grande-quil-faut-changer-dechelle-dunite.html
-- Anthropic accorde un accès « interne » sans filtre à un observateur d'IA indépendant
-    Ars Technica : https://arstechnica.com/ai/2026/10/anthropic-gives-outside-ai-watchdog-employee-like-access/
-- Un piège invisible dans votre barre d'adresse : le danger des homoglyphes
-    Numerama : https://www.numerama.com/cyberguerre/2353923-vous-ne-voyez-aucune-difference-entre-ce-a-et-ce-%d0%b0-et-cest-un-enorme-probleme-de-cybersecurite.html
-
-Genere automatiquement par Culture G.</description>
-      <itunes:summary>La France lance Arcadia, son IA de commandement militaire pour s'émanciper du géant américain Palantir. Au même moment, la sonde Voyager 1 franchit le seuil mythique du jour-lumière à près de 26 milliards de kilomètres de la Terre.
-
-Sources de cet episode :
-
-- Arcadia : la France lance son IA de commandement militaire face à Palantir
-    Numerama : https://www.numerama.com/tech/2351643-je-pense-quil-faut-refuser-de-dependre-de-solutions-americaines-avec-arcadia-la-france-mise-sur-son-ia-de-commandement-pour-echapper-a-lamericain-palantir.html
-- Voyager 1 : la sonde spatiale franchit le seuil mythique du « jour-lumière »
-    Numerama : https://www.numerama.com/sciences/2352555-le-decompte-final-a-commence-voyager-1-va-franchir-une-distance-si-grande-quil-faut-changer-dechelle-dunite.html
-- Anthropic accorde un accès « interne » sans filtre à un observateur d'IA indépendant
-    Ars Technica : https://arstechnica.com/ai/2026/10/anthropic-gives-outside-ai-watchdog-employee-like-access/
-- Un piège invisible dans votre barre d'adresse : le danger des homoglyphes
-    Numerama : https://www.numerama.com/cyberguerre/2353923-vous-ne-voyez-aucune-difference-entre-ce-a-et-ce-%d0%b0-et-cest-un-enorme-probleme-de-cybersecurite.html
-
-Genere automatiquement par Culture G.</itunes:summary>
-      <itunes:subtitle>La France lance Arcadia, son IA de commandement militaire pour s'émanciper du géant américain Palantir. Au même moment, la sonde Voyager 1 franchit le seuil mythique du jour-lumière à près de 26 milliards de kilomètres de la Terre.</itunes:subtitle>
-      <itunes:duration>00:14:44</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-      <itunes:episodeType>full</itunes:episodeType>
-      <enclosure url="https://scadagoal.github.io/culture-g/episodes/2026-10-19.mp3" length="7068717" type="audio/mpeg"/>
     </item>
   </channel>
 </rss>

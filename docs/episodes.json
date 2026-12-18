@@ -1,5 +1,15 @@
 [
   {
+    "slug": "2026-12-18",
+    "title": "Mistral 5 en torrent et fronde chez les matheux",
+    "teaser": "Mistral bouscule le secteur avec ses modeles Mistral 5 Nano et Flash partages en torrent, pendant que trois cents mathematiciens se levent contre les pretentions scientifiques d'Anthropic. Tour d'horizon d'une journee marquee par le retour du controle utilisateur chez Adobe et un braquage de puces record.",
+    "notes": "Sources de cet episode :\n\n- Mistral 5 : le champion français dégaine ses versions Nano et Flash en torrent\n    Mistral AI : https://mistral.ai/news/mistral-5/\n    Numerama : https://www.numerama.com/tech/2403697-mistral-publie-deux-nouveaux-modeles-dia-en-torrent-258-go-et-63-go-a-telecharger.html\n- Hypothèse de Riemann : la fronde des mathématiciens contre Anthropic\n    Numerama : https://www.numerama.com/sciences/2403615-il-faut-que-ca-cesse-apres-lhypothese-de-riemann-plus-de-300-signataires-appellent-a-boycotter-le-mathematicien-danthropic.html\n- Trop d'IA tue l'IA : Adobe contraint d'ajouter un bouton de désactivation\n    Next.ink : https://next.ink/274638/apres-avoir-mis-de-lia-generative-partout-adobe-ajoute-un-bouton-pour-la-desactiver/\n- Braquage du siècle en Californie : 200 millions de dollars de GPU Nvidia dérobés\n    Ars Technica : https://arstechnica.com/tech-policy/2026/12/california-cops-arrest-cargo-thieves-accused-of-stealing-nvidia-chips-worth-200m/\n- Typographie au volant : quand le choix d'une police met en danger les automobilistes\n    Ars Technica : https://arstechnica.com/cars/2026/12/caution-that-typeface-could-be-hazardous-to-your-driving/\n\nGenere automatiquement par Culture G.",
+    "audio": "2026-12-18.mp3",
+    "bytes": 5939564,
+    "duration": 742.39,
+    "published": "2026-12-18T06:10:34.173644+00:00"
+  },
+  {
     "slug": "2026-12-17",
     "title": "Gemini Titanium, l'œil d'Astra et le basculement du web",
     "teaser": "Google lance un modèle d'IA réservé aux cyberdéfenseurs capable de traquer les failles en quelques minutes, tandis qu'OpenAI pousse la vision artificielle à reconstituer des documents broyés. Pendant ce temps, le trafic mondial d'Internet bascule officiellement aux mains des machines.",
@@ -528,15 +538,5 @@
     "bytes": 7326189,
     "duration": 915.72,
     "published": "2026-10-20T05:13:56.036450+00:00"
-  },
-  {
-    "slug": "2026-10-19",
-    "title": "Arcadia contre Palantir et le jour-lumière de Voyager 1",
-    "teaser": "La France lance Arcadia, son IA de commandement militaire pour s'émanciper du géant américain Palantir. Au même moment, la sonde Voyager 1 franchit le seuil mythique du jour-lumière à près de 26 milliards de kilomètres de la Terre.",
-    "notes": "Sources de cet episode :\n\n- Arcadia : la France lance son IA de commandement militaire face à Palantir\n    Numerama : https://www.numerama.com/tech/2351643-je-pense-quil-faut-refuser-de-dependre-de-solutions-americaines-avec-arcadia-la-france-mise-sur-son-ia-de-commandement-pour-echapper-a-lamericain-palantir.html\n- Voyager 1 : la sonde spatiale franchit le seuil mythique du « jour-lumière »\n    Numerama : https://www.numerama.com/sciences/2352555-le-decompte-final-a-commence-voyager-1-va-franchir-une-distance-si-grande-quil-faut-changer-dechelle-dunite.html\n- Anthropic accorde un accès « interne » sans filtre à un observateur d'IA indépendant\n    Ars Technica : https://arstechnica.com/ai/2026/10/anthropic-gives-outside-ai-watchdog-employee-like-access/\n- Un piège invisible dans votre barre d'adresse : le danger des homoglyphes\n    Numerama : https://www.numerama.com/cyberguerre/2353923-vous-ne-voyez-aucune-difference-entre-ce-a-et-ce-%d0%b0-et-cest-un-enorme-probleme-de-cybersecurite.html\n\nGenere automatiquement par Culture G.",
-    "audio": "2026-10-19.mp3",
-    "bytes": 7068717,
-    "duration": 883.52,
-    "published": "2026-10-19T04:56:24.427021+00:00"
   }
 ]
