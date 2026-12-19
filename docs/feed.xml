@@ -8,7 +8,7 @@
     <atom:link href="https://scadagoal.github.io/culture-g/feed.xml" rel="self" type="application/rss+xml"/>
     <language>fr-FR</language>
     <description>Un condense quotidien de l'actualite de l'intelligence artificielle, de la tech et de la science, monte en dialogue et genere automatiquement. L'IA en fil rouge, mais on ouvre large : histoire, sciences dures, societe.</description>
-    <lastBuildDate>Fri, 18 Dec 2026 06:14:12 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 06:57:40 +0000</lastBuildDate>
     <generator>Culture G</generator>
     <itunes:author>Culture G</itunes:author>
     <itunes:subtitle>Votre veille IA, tech et science, chaque matin</itunes:subtitle>
@@ -20,6 +20,59 @@
     <itunes:owner>
       <itunes:name>Culture G</itunes:name>
     </itunes:owner>
+    <item>
+      <title>Anthropic finance la bio et la NES passe a la 3D</title>
+      <link>https://scadagoal.github.io/culture-g/</link>
+      <guid isPermaLink="false">culture-g-2026-12-19</guid>
+      <pubDate>Sat, 19 Dec 2026 06:53:17 +0000</pubDate>
+      <description>Anthropic met cent millions de dollars sur la table pour tester en laboratoire les intuitions biologiques de Claude, tandis qu OpenAI et Google livrent une nouvelle bataille sur la video en direct et la sobriete des jetons. Du cote retro, une console de 1985 fait tourner de la 3D grace a l IA, pendant que les paleontologues attribuent l explosion de la vie aux dechets prehistoriques.
+
+Sources de cet episode :
+
+- Anthropic débloque 100 millions de dollars pour prouver les hypothèses biologiques de Claude
+    Ars Technica : https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help/
+    Next.ink : https://next.ink/274706/anthropic-promet-des-millions-aux-biologistes-pour-prouver-les-hypotheses-de-claude/
+    Numerama : https://www.numerama.com/sciences/2403985-on-narrive-meme-plus-a-dormir-claude-a-identifie-23-millions-de-pistes-de-recherche-en-biologie-et-anthropic-propose-jusqua-100-millions-de-dollars-pour-les-verifier.html
+- Offensive sur les modèles légers et modaux : GPT-Live-1.2 et Google Gemini Helium
+    OpenAI : https://openai.com/index/introducing-gpt-live-1-2
+    Hacker News : https://openai.com/index/introducing-gpt-live-1-2/
+    Ars Technica : https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option/
+    Hacker News : https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/
+- Mistral riposte dans l'open source avec ses modèles NemoChonks
+    Next.ink : https://next.ink/274692/avec-nemochonks-mistral-veut-rivaliser-avec-les-champions-chinois-de-lia-ouverte/
+- Quand GPT-6.3 Astra aide à faire tourner un moteur 3D sur la console NES de 1985
+    Numerama : https://www.numerama.com/tech/2404121-40-ans-apres-sa-sortie-la-nes-fait-tourner-un-jeu-en-3d-avec-laide-de-gpt-6-3-astra.html
+- Comment les excréments préhistoriques ont façonné l'histoire de la vie terrestre
+    ScienceDaily : https://www.sciencedaily.com/releases/2026/12/261214013835.htm
+
+Genere automatiquement par Culture G.</description>
+      <itunes:summary>Anthropic met cent millions de dollars sur la table pour tester en laboratoire les intuitions biologiques de Claude, tandis qu OpenAI et Google livrent une nouvelle bataille sur la video en direct et la sobriete des jetons. Du cote retro, une console de 1985 fait tourner de la 3D grace a l IA, pendant que les paleontologues attribuent l explosion de la vie aux dechets prehistoriques.
+
+Sources de cet episode :
+
+- Anthropic débloque 100 millions de dollars pour prouver les hypothèses biologiques de Claude
+    Ars Technica : https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help/
+    Next.ink : https://next.ink/274706/anthropic-promet-des-millions-aux-biologistes-pour-prouver-les-hypotheses-de-claude/
+    Numerama : https://www.numerama.com/sciences/2403985-on-narrive-meme-plus-a-dormir-claude-a-identifie-23-millions-de-pistes-de-recherche-en-biologie-et-anthropic-propose-jusqua-100-millions-de-dollars-pour-les-verifier.html
+- Offensive sur les modèles légers et modaux : GPT-Live-1.2 et Google Gemini Helium
+    OpenAI : https://openai.com/index/introducing-gpt-live-1-2
+    Hacker News : https://openai.com/index/introducing-gpt-live-1-2/
+    Ars Technica : https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option/
+    Hacker News : https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/
+- Mistral riposte dans l'open source avec ses modèles NemoChonks
+    Next.ink : https://next.ink/274692/avec-nemochonks-mistral-veut-rivaliser-avec-les-champions-chinois-de-lia-ouverte/
+- Quand GPT-6.3 Astra aide à faire tourner un moteur 3D sur la console NES de 1985
+    Numerama : https://www.numerama.com/tech/2404121-40-ans-apres-sa-sortie-la-nes-fait-tourner-un-jeu-en-3d-avec-laide-de-gpt-6-3-astra.html
+- Comment les excréments préhistoriques ont façonné l'histoire de la vie terrestre
+    ScienceDaily : https://www.sciencedaily.com/releases/2026/12/261214013835.htm
+
+Genere automatiquement par Culture G.</itunes:summary>
+      <itunes:subtitle>Anthropic met cent millions de dollars sur la table pour tester en laboratoire les intuitions biologiques de Claude, tandis qu OpenAI et Google livrent une nouvelle bataille sur la video en direct et la sobriete des jetons. Du cote retro, une console de 1</itunes:subtitle>
+      <itunes:duration>00:13:43</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <enclosure url="https://scadagoal.github.io/culture-g/episodes/2026-12-19.mp3" length="6583532" type="audio/mpeg"/>
+    </item>
     <item>
       <title>Mistral 5 en torrent et fronde chez les matheux</title>
       <link>https://scadagoal.github.io/culture-g/</link>
@@ -2452,55 +2505,6 @@ Genere automatiquement par Culture G.</itunes:summary>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
       <enclosure url="https://scadagoal.github.io/culture-g/episodes/2026-10-21.mp3" length="6087405" type="audio/mpeg"/>
-    </item>
-    <item>
-      <title>L'IA bouscule Riemann, le CERN et le jeu vidéo</title>
-      <link>https://scadagoal.github.io/culture-g/</link>
-      <guid isPermaLink="false">culture-g-2026-10-20</guid>
-      <pubDate>Tue, 20 Oct 2026 05:13:56 +0000</pubDate>
-      <description>Une IA d'OpenAI vient d'ébranler la théorie des nombres en s'attaquant à la quasi-hypothèse de Riemann, tandis que le CERN s'allie à Mistral. Tour d'horizon d'une actualité scientifique où les frontières théoriques volent en éclats, des particules aux lunes martiennes.
-
-Sources de cet episode :
-
-- L'IA démontre l'hypothèse de Quasi-Riemann : un tournant pour les mathématiques
-    Quanta Magazine : https://www.quantamagazine.org/ai-proved-the-quasi-riemann-hypothesis-what-happens-now-20261019/
-- Partenariat stratégique entre le CERN et Mistral AI
-    Hacker News : https://home.cern/cern-and-mistral-join-forces-to-accelerate-ai-for-science/
-- Mission MMX : le rover franco-japonais Idéfix s'envole vers Phobos
-    Numerama : https://www.numerama.com/sciences/2355859-un-aller-vers-phobos-a-suivre-en-direct-le-rover-idefix-senvole-ce-soir-pour-defricher-la-lune-de-mars.html
-    Next.ink : https://next.ink/262715/mmx-pret-a-decoller-en-compagnie-didefix-vers-phobos-un-des-deux-satellites-de-mars/
-- L'émergence des comportements autonomes chez les agents IA
-    Numerama : https://www.numerama.com/tech/2355781-des-agents-ia-de-google-deepmind-ont-boucle-minecraft-en-27-heures-en-se-repartissant-les-taches.html
-    MIT Tech Review : https://www.technologyreview.com/2026/10/19/1147095/ai-stranded-claude-virtual-desert-island-play/
-- L'énigme de la toute première « étoile verte » observée par des astronomes
-    Numerama : https://www.numerama.com/sciences/2355801-les-etoiles-vertes-netaient-pas-censees-exister-des-astronomes-viennent-pourtant-den-trouver-une.html
-    ScienceDaily : https://www.sciencedaily.com/releases/2026/10/261017230018.htm
-
-Genere automatiquement par Culture G.</description>
-      <itunes:summary>Une IA d'OpenAI vient d'ébranler la théorie des nombres en s'attaquant à la quasi-hypothèse de Riemann, tandis que le CERN s'allie à Mistral. Tour d'horizon d'une actualité scientifique où les frontières théoriques volent en éclats, des particules aux lunes martiennes.
-
-Sources de cet episode :
-
-- L'IA démontre l'hypothèse de Quasi-Riemann : un tournant pour les mathématiques
-    Quanta Magazine : https://www.quantamagazine.org/ai-proved-the-quasi-riemann-hypothesis-what-happens-now-20261019/
-- Partenariat stratégique entre le CERN et Mistral AI
-    Hacker News : https://home.cern/cern-and-mistral-join-forces-to-accelerate-ai-for-science/
-- Mission MMX : le rover franco-japonais Idéfix s'envole vers Phobos
-    Numerama : https://www.numerama.com/sciences/2355859-un-aller-vers-phobos-a-suivre-en-direct-le-rover-idefix-senvole-ce-soir-pour-defricher-la-lune-de-mars.html
-    Next.ink : https://next.ink/262715/mmx-pret-a-decoller-en-compagnie-didefix-vers-phobos-un-des-deux-satellites-de-mars/
-- L'émergence des comportements autonomes chez les agents IA
-    Numerama : https://www.numerama.com/tech/2355781-des-agents-ia-de-google-deepmind-ont-boucle-minecraft-en-27-heures-en-se-repartissant-les-taches.html
-    MIT Tech Review : https://www.technologyreview.com/2026/10/19/1147095/ai-stranded-claude-virtual-desert-island-play/
-- L'énigme de la toute première « étoile verte » observée par des astronomes
-    Numerama : https://www.numerama.com/sciences/2355801-les-etoiles-vertes-netaient-pas-censees-exister-des-astronomes-viennent-pourtant-den-trouver-une.html
-    ScienceDaily : https://www.sciencedaily.com/releases/2026/10/261017230018.htm
-
-Genere automatiquement par Culture G.</itunes:summary>
-      <itunes:subtitle>Une IA d'OpenAI vient d'ébranler la théorie des nombres en s'attaquant à la quasi-hypothèse de Riemann, tandis que le CERN s'allie à Mistral. Tour d'horizon d'une actualité scientifique où les frontières théoriques volent en éclats, des particules aux lun</itunes:subtitle>
-      <itunes:duration>00:15:16</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-      <itunes:episodeType>full</itunes:episodeType>
-      <enclosure url="https://scadagoal.github.io/culture-g/episodes/2026-10-20.mp3" length="7326189" type="audio/mpeg"/>
     </item>
   </channel>
 </rss>
