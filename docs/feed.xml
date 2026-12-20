@@ -8,7 +8,7 @@
     <atom:link href="https://scadagoal.github.io/culture-g/feed.xml" rel="self" type="application/rss+xml"/>
     <language>fr-FR</language>
     <description>Un condense quotidien de l'actualite de l'intelligence artificielle, de la tech et de la science, monte en dialogue et genere automatiquement. L'IA en fil rouge, mais on ouvre large : histoire, sciences dures, societe.</description>
-    <lastBuildDate>Sat, 19 Dec 2026 06:57:40 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 05:36:04 +0000</lastBuildDate>
     <generator>Culture G</generator>
     <itunes:author>Culture G</itunes:author>
     <itunes:subtitle>Votre veille IA, tech et science, chaque matin</itunes:subtitle>
@@ -20,6 +20,55 @@
     <itunes:owner>
       <itunes:name>Culture G</itunes:name>
     </itunes:owner>
+    <item>
+      <title>IA en direct, fronde chez Anthropic et alerte DeepMind</title>
+      <link>https://scadagoal.github.io/culture-g/</link>
+      <guid isPermaLink="false">culture-g-2026-12-20</guid>
+      <pubDate>Sun, 20 Dec 2026 05:33:07 +0000</pubDate>
+      <description>OpenAI dévoile un modèle multimodal capable de s'inviter de lui-même dans vos échanges réels, pendant qu'Anthropic affronte une fronde sans précédent du monde scientifique. Entre démission choc chez DeepMind et percées physiques en robotique, le tour d'horizon complet du jour.
+
+Sources de cet episode :
+
+- OpenAI dévoile GPT-Live-1.2 : le traitement multimodal en temps réel
+    Numerama : https://www.numerama.com/tech/2404857-chatgpt-peut-desormais-ecouter-parler-et-voir-en-meme-temps-avec-gpt-live-1-2-il-analyse-ce-que-vous-filmez-en-temps-reel-et-intervient-de-lui-meme.html
+- La fronde du monde scientifique face aux bridages d'Anthropic
+    Numerama : https://www.numerama.com/cyberguerre/2404907-je-ne-prends-pas-cette-decision-a-la-legere-accusee-de-sabotage-anthropic-va-brider-davantage-claude-pour-freiner-la-course-a-lia-sauf-dans-ses-propres-laborat.html
+    Numerama : https://www.numerama.com/sciences/2404869-il-est-temps-que-jecrive-quelque-chose-de-comprehensible-vise-par-un-appel-au-boycott-le-mathematicien-danthropic-qui-a-demontre-lhypothese-de-riemann-s.html
+    Hacker News : https://twitter.com/mark_k/status/2134189805395120497
+    Hacker News : https://news.ycombinator.com/item?id=50968353
+- Démission choc chez Google DeepMind sur la sécurité des modèles
+    Numerama : https://www.numerama.com/tech/2404871-je-ne-sais-pas-combien-de-temps-il-nous-reste-un-responsable-de-google-deepmind-demissionne-et-appelle-a-ralentir-le-developpement-de-lia.html
+- Robotique autonome : l'accélération fulgurante de la semaine
+    Vision IA : https://www.youtube.com/watch?v=n_pU_WaZT4M
+- Insolite : quand des agents IA offensifs se font piéger par un jeu de donjon
+    Numerama : https://www.numerama.com/cyberguerre/2404737-des-agents-ia-ratent-leur-piratage-a-cause-dun-jeu-de-donjon-des-ecrans-samsung-et-lg-laissent-trainer-de-quoi-intercepter-netflix-annas-archive-annonce-sa-fermeture-on-vous-raconte-la-semaine.html
+
+Genere automatiquement par Culture G.</description>
+      <itunes:summary>OpenAI dévoile un modèle multimodal capable de s'inviter de lui-même dans vos échanges réels, pendant qu'Anthropic affronte une fronde sans précédent du monde scientifique. Entre démission choc chez DeepMind et percées physiques en robotique, le tour d'horizon complet du jour.
+
+Sources de cet episode :
+
+- OpenAI dévoile GPT-Live-1.2 : le traitement multimodal en temps réel
+    Numerama : https://www.numerama.com/tech/2404857-chatgpt-peut-desormais-ecouter-parler-et-voir-en-meme-temps-avec-gpt-live-1-2-il-analyse-ce-que-vous-filmez-en-temps-reel-et-intervient-de-lui-meme.html
+- La fronde du monde scientifique face aux bridages d'Anthropic
+    Numerama : https://www.numerama.com/cyberguerre/2404907-je-ne-prends-pas-cette-decision-a-la-legere-accusee-de-sabotage-anthropic-va-brider-davantage-claude-pour-freiner-la-course-a-lia-sauf-dans-ses-propres-laborat.html
+    Numerama : https://www.numerama.com/sciences/2404869-il-est-temps-que-jecrive-quelque-chose-de-comprehensible-vise-par-un-appel-au-boycott-le-mathematicien-danthropic-qui-a-demontre-lhypothese-de-riemann-s.html
+    Hacker News : https://twitter.com/mark_k/status/2134189805395120497
+    Hacker News : https://news.ycombinator.com/item?id=50968353
+- Démission choc chez Google DeepMind sur la sécurité des modèles
+    Numerama : https://www.numerama.com/tech/2404871-je-ne-sais-pas-combien-de-temps-il-nous-reste-un-responsable-de-google-deepmind-demissionne-et-appelle-a-ralentir-le-developpement-de-lia.html
+- Robotique autonome : l'accélération fulgurante de la semaine
+    Vision IA : https://www.youtube.com/watch?v=n_pU_WaZT4M
+- Insolite : quand des agents IA offensifs se font piéger par un jeu de donjon
+    Numerama : https://www.numerama.com/cyberguerre/2404737-des-agents-ia-ratent-leur-piratage-a-cause-dun-jeu-de-donjon-des-ecrans-samsung-et-lg-laissent-trainer-de-quoi-intercepter-netflix-annas-archive-annonce-sa-fermeture-on-vous-raconte-la-semaine.html
+
+Genere automatiquement par Culture G.</itunes:summary>
+      <itunes:subtitle>OpenAI dévoile un modèle multimodal capable de s'inviter de lui-même dans vos échanges réels, pendant qu'Anthropic affronte une fronde sans précédent du monde scientifique. Entre démission choc chez DeepMind et percées physiques en robotique, le tour d'ho</itunes:subtitle>
+      <itunes:duration>00:11:18</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <enclosure url="https://scadagoal.github.io/culture-g/episodes/2026-12-20.mp3" length="5425964" type="audio/mpeg"/>
+    </item>
     <item>
       <title>Anthropic finance la bio et la NES passe a la 3D</title>
       <link>https://scadagoal.github.io/culture-g/</link>
@@ -2466,45 +2515,6 @@ Genere automatiquement par Culture G.</itunes:summary>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
       <enclosure url="https://scadagoal.github.io/culture-g/episodes/2026-10-22.mp3" length="7242669" type="audio/mpeg"/>
-    </item>
-    <item>
-      <title>Mistral vocal, DeepSeek accélère et Google condamné</title>
-      <link>https://scadagoal.github.io/culture-g/</link>
-      <guid isPermaLink="false">culture-g-2026-10-21</guid>
-      <pubDate>Wed, 21 Oct 2026 05:03:59 +0000</pubDate>
-      <description>Mistral lance Voxtral 3 pour transformer ses modèles en agents vocaux capables d'exécuter des actions en direct. Pendant ce temps, un tribunal allemand condamne Google pour les hallucinations diffamatoires de son moteur de recherche.
-
-Sources de cet episode :
-
-- Mistral AI lance Voxtral 3, son agent vocal temps réel
-    Hacker News : https://mistral.ai/news/voxtral-3/
-- DeepSeek libère DeepInfer pour accélérer l'inférence de ses modèles
-    Hacker News : https://github.com/deepseek-ai/DeepInfer
-- Google jugé responsable des accusations diffamatoires générées par son IA
-    Next.ink : https://next.ink/262894/un-homme-accuse-a-tort-de-crime-sexuel-par-lia-de-google-lentreprise-jugee-responsable/
-- Comment de fausses statistiques en ligne finissent dans la mémoire des IA
-    Hacker News : https://peec.ai/blog/publish-stats-get-cited-the-tactic-that-put-my-data-all-over-the-web
-
-Genere automatiquement par Culture G.</description>
-      <itunes:summary>Mistral lance Voxtral 3 pour transformer ses modèles en agents vocaux capables d'exécuter des actions en direct. Pendant ce temps, un tribunal allemand condamne Google pour les hallucinations diffamatoires de son moteur de recherche.
-
-Sources de cet episode :
-
-- Mistral AI lance Voxtral 3, son agent vocal temps réel
-    Hacker News : https://mistral.ai/news/voxtral-3/
-- DeepSeek libère DeepInfer pour accélérer l'inférence de ses modèles
-    Hacker News : https://github.com/deepseek-ai/DeepInfer
-- Google jugé responsable des accusations diffamatoires générées par son IA
-    Next.ink : https://next.ink/262894/un-homme-accuse-a-tort-de-crime-sexuel-par-lia-de-google-lentreprise-jugee-responsable/
-- Comment de fausses statistiques en ligne finissent dans la mémoire des IA
-    Hacker News : https://peec.ai/blog/publish-stats-get-cited-the-tactic-that-put-my-data-all-over-the-web
-
-Genere automatiquement par Culture G.</itunes:summary>
-      <itunes:subtitle>Mistral lance Voxtral 3 pour transformer ses modèles en agents vocaux capables d'exécuter des actions en direct. Pendant ce temps, un tribunal allemand condamne Google pour les hallucinations diffamatoires de son moteur de recherche.</itunes:subtitle>
-      <itunes:duration>00:12:41</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-      <itunes:episodeType>full</itunes:episodeType>
-      <enclosure url="https://scadagoal.github.io/culture-g/episodes/2026-10-21.mp3" length="6087405" type="audio/mpeg"/>
     </item>
   </channel>
 </rss>
