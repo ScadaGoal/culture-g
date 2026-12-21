@@ -1,5 +1,15 @@
 [
   {
+    "slug": "2026-12-21",
+    "title": "Mistral 5 en torrent, data centers géants et sifflet pirate",
+    "teaser": "Pendant que Mistral distribue son modèle en BitTorrent, Anthropic braque les développeurs en verrouillant ses données. Retour aussi sur le projet fou de data center de Meta et l'origine insolite du mot phishing.",
+    "notes": "Sources de cet episode :\n\n- La guerre des labos IA : Mistral 5 sort en torrent pendant qu'Anthropic fâche les développeurs\n    Numerama : https://www.numerama.com/tech/2404481-mistral-5-widgets-claude-et-resolution-de-jepa-le-recap-tech-de-la-semaine.html\n    Hacker News : https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html\n    Hacker News : https://verne.sh/goodbye-anthropic/\n    Hacker News : https://github.com/LEXUGE/robotic\n- Data centers IA : Meta projette un monstre de 5 gigawatts nommé Hyperion\n    Grand Angle Nova : https://www.youtube.com/watch?v=X0pXVZbKZpE\n- Pourquoi écrit-on « phishing » avec un « ph » ? L'histoire de la culture phreaking\n    Numerama : https://www.numerama.com/cyberguerre/2404323-tout-serait-parti-dun-paquet-de-cereales-pourquoi-diable-ecrit-on-phishing-avec-un-ph.html\n- D'où vient la masse de l'électron ? Le grand mystère de la physique au CERN\n    Numerama : https://www.numerama.com/sciences/2404513-on-ignore-comment-lelectron-lune-des-particules-les-plus-etudiees-au-monde-acquiert-sa-masse-un-collisionneur-franco-suisse-pourrait-y-remedier.html\n- 180 DVD et une IA pour mettre à jour le GPS d'une Volvo de 2006\n    Numerama : https://www.numerama.com/tech/2404363-jetais-naif-je-pensais-que-ca-allait-prendre-dix-jours-cet-etudiant-francais-a-grave-180-dvd-pour-mettre-a-jour-le-gps-dorigine-de-sa-volvo-de-2006.html\n\nGenere automatiquement par Culture G.",
+    "audio": "2026-12-21.mp3",
+    "bytes": 6021740,
+    "duration": 752.65,
+    "published": "2026-12-21T06:33:13.169683+00:00"
+  },
+  {
     "slug": "2026-12-20",
     "title": "IA en direct, fronde chez Anthropic et alerte DeepMind",
     "teaser": "OpenAI dévoile un modèle multimodal capable de s'inviter de lui-même dans vos échanges réels, pendant qu'Anthropic affronte une fronde sans précédent du monde scientifique. Entre démission choc chez DeepMind et percées physiques en robotique, le tour d'horizon complet du jour.",
@@ -528,15 +538,5 @@
     "bytes": 6190509,
     "duration": 773.76,
     "published": "2026-10-23T05:11:15.292375+00:00"
-  },
-  {
-    "slug": "2026-10-22",
-    "title": "Mistral passe au vocal, PHP sous tension et Mars à plein régime",
-    "teaser": "Mistral sort de sa zone de confort avec deux nouveaux modèles dédiés à la voix et aux séries temporelles, tandis qu'une faille critique découverte avec l'aide de l'IA secoue l'écosystème PHP. Nous verrons aussi comment un essaim d'agents virtuels et la biologie moléculaire bousculent la recherche médicale.",
-    "notes": "Sources de cet episode :\n\n- Mistral AI diversifie ses modèles avec Voxtral 3 et Timestral\n    Next.ink : https://next.ink/263031/mistral-revient-sur-laudio-avec-voxtral-3-et-entre-dans-les-previsions-avec-timestral/\n- Panique sur le Web : des failles critiques corrigées d'urgence dans PHP\n    Numerama : https://www.numerama.com/tech/2358375-des-sites-web-inaccessibles-du-japon-a-leurope-les-autorites-appellent-a-mettre-php-a-jour-en-urgence.html\n    Hacker News : https://thephp.foundation/blog/2026/10/21/todays-php-security-release-and-how-were-strengthening-php-security/\n    Next.ink : https://next.ink/262987/php-va-corriger-deux-vulnerabilites-critiques-aujourdhui/\n    Hacker News : https://github.com/php/php-src/releases/tag/php-8.2.35\n    Hacker News : https://www.wiz.io/blog/php2shell-php-rce\n- Des milliers d'agents IA en essaim pour explorer le cerveau humain\n    OpenAI : https://openai.com/index/scaling-ai-research-for-complex-biological-data\n- Biologie : 60 ans de vieillissement cellulaire effacés en laboratoire\n    ScienceDaily : https://www.sciencedaily.com/releases/2026/10/261020085013.htm\n- Le rover Perseverance bat le record historique de distance extraterrestre\n    ScienceDaily : https://www.sciencedaily.com/releases/2026/10/261020084818.htm\n\nGenere automatiquement par Culture G.",
-    "audio": "2026-10-22.mp3",
-    "bytes": 7242669,
-    "duration": 905.28,
-    "published": "2026-10-22T05:08:06.389629+00:00"
   }
 ]

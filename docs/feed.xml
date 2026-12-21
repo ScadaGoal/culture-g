@@ -8,7 +8,7 @@
     <atom:link href="https://scadagoal.github.io/culture-g/feed.xml" rel="self" type="application/rss+xml"/>
     <language>fr-FR</language>
     <description>Un condense quotidien de l'actualite de l'intelligence artificielle, de la tech et de la science, monte en dialogue et genere automatiquement. L'IA en fil rouge, mais on ouvre large : histoire, sciences dures, societe.</description>
-    <lastBuildDate>Sun, 20 Dec 2026 05:36:04 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 06:36:33 +0000</lastBuildDate>
     <generator>Culture G</generator>
     <itunes:author>Culture G</itunes:author>
     <itunes:subtitle>Votre veille IA, tech et science, chaque matin</itunes:subtitle>
@@ -20,6 +20,55 @@
     <itunes:owner>
       <itunes:name>Culture G</itunes:name>
     </itunes:owner>
+    <item>
+      <title>Mistral 5 en torrent, data centers géants et sifflet pirate</title>
+      <link>https://scadagoal.github.io/culture-g/</link>
+      <guid isPermaLink="false">culture-g-2026-12-21</guid>
+      <pubDate>Mon, 21 Dec 2026 06:33:13 +0000</pubDate>
+      <description>Pendant que Mistral distribue son modèle en BitTorrent, Anthropic braque les développeurs en verrouillant ses données. Retour aussi sur le projet fou de data center de Meta et l'origine insolite du mot phishing.
+
+Sources de cet episode :
+
+- La guerre des labos IA : Mistral 5 sort en torrent pendant qu'Anthropic fâche les développeurs
+    Numerama : https://www.numerama.com/tech/2404481-mistral-5-widgets-claude-et-resolution-de-jepa-le-recap-tech-de-la-semaine.html
+    Hacker News : https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html
+    Hacker News : https://verne.sh/goodbye-anthropic/
+    Hacker News : https://github.com/LEXUGE/robotic
+- Data centers IA : Meta projette un monstre de 5 gigawatts nommé Hyperion
+    Grand Angle Nova : https://www.youtube.com/watch?v=X0pXVZbKZpE
+- Pourquoi écrit-on « phishing » avec un « ph » ? L'histoire de la culture phreaking
+    Numerama : https://www.numerama.com/cyberguerre/2404323-tout-serait-parti-dun-paquet-de-cereales-pourquoi-diable-ecrit-on-phishing-avec-un-ph.html
+- D'où vient la masse de l'électron ? Le grand mystère de la physique au CERN
+    Numerama : https://www.numerama.com/sciences/2404513-on-ignore-comment-lelectron-lune-des-particules-les-plus-etudiees-au-monde-acquiert-sa-masse-un-collisionneur-franco-suisse-pourrait-y-remedier.html
+- 180 DVD et une IA pour mettre à jour le GPS d'une Volvo de 2006
+    Numerama : https://www.numerama.com/tech/2404363-jetais-naif-je-pensais-que-ca-allait-prendre-dix-jours-cet-etudiant-francais-a-grave-180-dvd-pour-mettre-a-jour-le-gps-dorigine-de-sa-volvo-de-2006.html
+
+Genere automatiquement par Culture G.</description>
+      <itunes:summary>Pendant que Mistral distribue son modèle en BitTorrent, Anthropic braque les développeurs en verrouillant ses données. Retour aussi sur le projet fou de data center de Meta et l'origine insolite du mot phishing.
+
+Sources de cet episode :
+
+- La guerre des labos IA : Mistral 5 sort en torrent pendant qu'Anthropic fâche les développeurs
+    Numerama : https://www.numerama.com/tech/2404481-mistral-5-widgets-claude-et-resolution-de-jepa-le-recap-tech-de-la-semaine.html
+    Hacker News : https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html
+    Hacker News : https://verne.sh/goodbye-anthropic/
+    Hacker News : https://github.com/LEXUGE/robotic
+- Data centers IA : Meta projette un monstre de 5 gigawatts nommé Hyperion
+    Grand Angle Nova : https://www.youtube.com/watch?v=X0pXVZbKZpE
+- Pourquoi écrit-on « phishing » avec un « ph » ? L'histoire de la culture phreaking
+    Numerama : https://www.numerama.com/cyberguerre/2404323-tout-serait-parti-dun-paquet-de-cereales-pourquoi-diable-ecrit-on-phishing-avec-un-ph.html
+- D'où vient la masse de l'électron ? Le grand mystère de la physique au CERN
+    Numerama : https://www.numerama.com/sciences/2404513-on-ignore-comment-lelectron-lune-des-particules-les-plus-etudiees-au-monde-acquiert-sa-masse-un-collisionneur-franco-suisse-pourrait-y-remedier.html
+- 180 DVD et une IA pour mettre à jour le GPS d'une Volvo de 2006
+    Numerama : https://www.numerama.com/tech/2404363-jetais-naif-je-pensais-que-ca-allait-prendre-dix-jours-cet-etudiant-francais-a-grave-180-dvd-pour-mettre-a-jour-le-gps-dorigine-de-sa-volvo-de-2006.html
+
+Genere automatiquement par Culture G.</itunes:summary>
+      <itunes:subtitle>Pendant que Mistral distribue son modèle en BitTorrent, Anthropic braque les développeurs en verrouillant ses données. Retour aussi sur le projet fou de data center de Meta et l'origine insolite du mot phishing.</itunes:subtitle>
+      <itunes:duration>00:12:33</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <enclosure url="https://scadagoal.github.io/culture-g/episodes/2026-12-21.mp3" length="6021740" type="audio/mpeg"/>
+    </item>
     <item>
       <title>IA en direct, fronde chez Anthropic et alerte DeepMind</title>
       <link>https://scadagoal.github.io/culture-g/</link>
@@ -2464,57 +2513,6 @@ Genere automatiquement par Culture G.</itunes:summary>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
       <enclosure url="https://scadagoal.github.io/culture-g/episodes/2026-10-23.mp3" length="6190509" type="audio/mpeg"/>
-    </item>
-    <item>
-      <title>Mistral passe au vocal, PHP sous tension et Mars à plein régime</title>
-      <link>https://scadagoal.github.io/culture-g/</link>
-      <guid isPermaLink="false">culture-g-2026-10-22</guid>
-      <pubDate>Thu, 22 Oct 2026 05:08:06 +0000</pubDate>
-      <description>Mistral sort de sa zone de confort avec deux nouveaux modèles dédiés à la voix et aux séries temporelles, tandis qu'une faille critique découverte avec l'aide de l'IA secoue l'écosystème PHP. Nous verrons aussi comment un essaim d'agents virtuels et la biologie moléculaire bousculent la recherche médicale.
-
-Sources de cet episode :
-
-- Mistral AI diversifie ses modèles avec Voxtral 3 et Timestral
-    Next.ink : https://next.ink/263031/mistral-revient-sur-laudio-avec-voxtral-3-et-entre-dans-les-previsions-avec-timestral/
-- Panique sur le Web : des failles critiques corrigées d'urgence dans PHP
-    Numerama : https://www.numerama.com/tech/2358375-des-sites-web-inaccessibles-du-japon-a-leurope-les-autorites-appellent-a-mettre-php-a-jour-en-urgence.html
-    Hacker News : https://thephp.foundation/blog/2026/10/21/todays-php-security-release-and-how-were-strengthening-php-security/
-    Next.ink : https://next.ink/262987/php-va-corriger-deux-vulnerabilites-critiques-aujourdhui/
-    Hacker News : https://github.com/php/php-src/releases/tag/php-8.2.35
-    Hacker News : https://www.wiz.io/blog/php2shell-php-rce
-- Des milliers d'agents IA en essaim pour explorer le cerveau humain
-    OpenAI : https://openai.com/index/scaling-ai-research-for-complex-biological-data
-- Biologie : 60 ans de vieillissement cellulaire effacés en laboratoire
-    ScienceDaily : https://www.sciencedaily.com/releases/2026/10/261020085013.htm
-- Le rover Perseverance bat le record historique de distance extraterrestre
-    ScienceDaily : https://www.sciencedaily.com/releases/2026/10/261020084818.htm
-
-Genere automatiquement par Culture G.</description>
-      <itunes:summary>Mistral sort de sa zone de confort avec deux nouveaux modèles dédiés à la voix et aux séries temporelles, tandis qu'une faille critique découverte avec l'aide de l'IA secoue l'écosystème PHP. Nous verrons aussi comment un essaim d'agents virtuels et la biologie moléculaire bousculent la recherche médicale.
-
-Sources de cet episode :
-
-- Mistral AI diversifie ses modèles avec Voxtral 3 et Timestral
-    Next.ink : https://next.ink/263031/mistral-revient-sur-laudio-avec-voxtral-3-et-entre-dans-les-previsions-avec-timestral/
-- Panique sur le Web : des failles critiques corrigées d'urgence dans PHP
-    Numerama : https://www.numerama.com/tech/2358375-des-sites-web-inaccessibles-du-japon-a-leurope-les-autorites-appellent-a-mettre-php-a-jour-en-urgence.html
-    Hacker News : https://thephp.foundation/blog/2026/10/21/todays-php-security-release-and-how-were-strengthening-php-security/
-    Next.ink : https://next.ink/262987/php-va-corriger-deux-vulnerabilites-critiques-aujourdhui/
-    Hacker News : https://github.com/php/php-src/releases/tag/php-8.2.35
-    Hacker News : https://www.wiz.io/blog/php2shell-php-rce
-- Des milliers d'agents IA en essaim pour explorer le cerveau humain
-    OpenAI : https://openai.com/index/scaling-ai-research-for-complex-biological-data
-- Biologie : 60 ans de vieillissement cellulaire effacés en laboratoire
-    ScienceDaily : https://www.sciencedaily.com/releases/2026/10/261020085013.htm
-- Le rover Perseverance bat le record historique de distance extraterrestre
-    ScienceDaily : https://www.sciencedaily.com/releases/2026/10/261020084818.htm
-
-Genere automatiquement par Culture G.</itunes:summary>
-      <itunes:subtitle>Mistral sort de sa zone de confort avec deux nouveaux modèles dédiés à la voix et aux séries temporelles, tandis qu'une faille critique découverte avec l'aide de l'IA secoue l'écosystème PHP. Nous verrons aussi comment un essaim d'agents virtuels et la bi</itunes:subtitle>
-      <itunes:duration>00:15:05</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-      <itunes:episodeType>full</itunes:episodeType>
-      <enclosure url="https://scadagoal.github.io/culture-g/episodes/2026-10-22.mp3" length="7242669" type="audio/mpeg"/>
     </item>
   </channel>
 </rss>
