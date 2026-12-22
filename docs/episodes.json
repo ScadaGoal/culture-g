@@ -1,5 +1,15 @@
 [
   {
+    "slug": "2026-12-22",
+    "title": "OpenAI, science et fronde contre Anthropic",
+    "teaser": "OpenAI dévoile GPT-Ada pour la recherche fondamentale tandis qu'Anthropic s'attire les foudres de la tech. Retour également sur la chute de l'hypothèse ETH et le succès de SpaceX.",
+    "notes": "Sources de cet episode :\n\n- OpenAI dévoile GPT-Ada et le programme Voyager pour la science\n    OpenAI : https://openai.com/index/voyager\n    OpenAI : https://openai.com/index/gpt-ada-physics\n    Numerama : https://www.numerama.com/tech/2405537-obtenir-des-resultats-jusquici-impossibles-openai-devoile-gpt-ada-et-entrouvre-les-portes-de-ses-laboratoires-a-une-poignee-de-privilegies.html\n    Hacker News : https://openai.com/index/voyager/\n    Hacker News : https://openai.com/index/gpt-ada-physics/\n- Anthropic sort Claude Opus 5.6 mais déclenche la colère de la communauté IA\n    Hacker News : https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6\n    Numerama : https://www.numerama.com/tech/2405701-pas-terrible-pour-rendre-la-pareille-le-patron-de-mistral-ai-enfonce-anthropic-deja-menace-dune-hemorragie-dabonnes-a-claude.html\n    Next.ink : https://next.ink/275053/anthropic-critiquee-apres-lannonce-de-restrictions-sur-lutilisation-de-ses-modeles-en-ia/\n    Hacker News : https://twitter.com/arthurmensch/status/2134902728568774739\n- La réfutabilité d'une hypothèse clé secoue l'informatique théorique\n    Quanta Magazine : https://www.quantamagazine.org/disproof-of-a-flagship-hypothesis-leaves-computer-scientists-reeling-20261221/\n- SpaceX rattrape le premier étage du Starship avec Mechazilla lors du 16e vol\n    Ars Technica : https://arstechnica.com/space/2026/12/is-spacexs-starship-finally-operational-yes-with-a-few-caveats/\n    Numerama : https://www.numerama.com/sciences/2405139-16e-vol-du-starship-premiere-grande-etape-reussie-pour-spacex-le-rattrapage-du-super-heavy-par-la-tour-mechazilla.html\n    Numerama : https://www.numerama.com/sciences/2404727-spacex-va-tenter-dattraper-les-2-etages-de-la-fusee-starship-ce-lundi-soir-suivez-ce-16e-vol-en-direct.html\n- Un ver bizarroïde qui détruit 61 % de son propre ADN\n    ScienceDaily : https://www.sciencedaily.com/releases/2026/12/261218015837.htm\n\nGenere automatiquement par Culture G.",
+    "audio": "2026-12-22.mp3",
+    "bytes": 4487468,
+    "duration": 560.86,
+    "published": "2026-12-22T07:27:21.715284+00:00"
+  },
+  {
     "slug": "2026-12-21",
     "title": "Mistral 5 en torrent, data centers géants et sifflet pirate",
     "teaser": "Pendant que Mistral distribue son modèle en BitTorrent, Anthropic braque les développeurs en verrouillant ses données. Retour aussi sur le projet fou de data center de Meta et l'origine insolite du mot phishing.",
@@ -528,15 +538,5 @@
     "bytes": 5657517,
     "duration": 707.12,
     "published": "2026-10-24T04:57:09.644168+00:00"
-  },
-  {
-    "slug": "2026-10-23",
-    "title": "DeepSeek lève 15 milliards et OpenAI s'attaque au COBOL",
-    "teaser": "DeepSeek prépare une levée de fonds colossale pour défier les géants américains pendant qu'OpenAI s'attaque à la modernisation du COBOL bancaire. Tour d'horizon complet avec la nouvelle cartographie forestière de Google, les avancées de l'ARN messager contre le mélanome et un étonnant mystère chez les oiseaux.",
-    "notes": "Sources de cet episode :\n\n- DeepSeek s'apprête à lever 15 milliards de dollars pour rivaliser avec les géants américains\n    Next.ink : https://next.ink/brief-article/deepseek-est-en-passe-de-finaliser-une-levee-de-fonds-de-15-milliards-de-dollars/\n- OpenAI s'attaque à la modernisation du COBOL et des vieux langages critiques\n    Next.ink : https://next.ink/263107/openai-sattaque-a-la-migration-des-projets-en-cobol/\n- L'IA de Google DeepMind cartographie la diversité des forêts terrestres à 10 mètres près\n    Google DeepMind : https://deepmind.google/blog/beyond-tree-cover-mapping-the-worlds-forest-types/\n- Un vaccin personnalisable à ARNm réduit de 42 % les récidives du mélanome\n    Ars Technica : https://arstechnica.com/health/2026/10/personalized-mrna-cancer-vaccine-cut-melanoma-death-recurrence-by-42/\n- Éthologie : les oiseaux sauvages ont davantage peur des femmes que des hommes\n    ScienceDaily : https://www.sciencedaily.com/releases/2026/10/261021231250.htm\n\nGenere automatiquement par Culture G.",
-    "audio": "2026-10-23.mp3",
-    "bytes": 6190509,
-    "duration": 773.76,
-    "published": "2026-10-23T05:11:15.292375+00:00"
   }
 ]
