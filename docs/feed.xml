@@ -8,7 +8,7 @@
     <atom:link href="https://scadagoal.github.io/culture-g/feed.xml" rel="self" type="application/rss+xml"/>
     <language>fr-FR</language>
     <description>Un condense quotidien de l'actualite de l'intelligence artificielle, de la tech et de la science, monte en dialogue et genere automatiquement. L'IA en fil rouge, mais on ouvre large : histoire, sciences dures, societe.</description>
-    <lastBuildDate>Tue, 22 Dec 2026 07:30:05 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 07:15:04 +0000</lastBuildDate>
     <generator>Culture G</generator>
     <itunes:author>Culture G</itunes:author>
     <itunes:subtitle>Votre veille IA, tech et science, chaque matin</itunes:subtitle>
@@ -20,6 +20,69 @@
     <itunes:owner>
       <itunes:name>Culture G</itunes:name>
     </itunes:owner>
+    <item>
+      <title>Mistral défie Anthropic, SpaceX capture l'histoire</title>
+      <link>https://scadagoal.github.io/culture-g/</link>
+      <guid isPermaLink="false">culture-g-2026-12-23</guid>
+      <pubDate>Wed, 23 Dec 2026 07:11:01 +0000</pubDate>
+      <description>Mistral lance son offensive pour la science ouverte face aux restrictions d'Anthropic, pendant que SpaceX réalise le tout premier rattrapage intégral du Starship et de son booster. Analyse d'une journée charnière entre code souverain, géopolitique des puces et géologie lunaire.
+
+Sources de cet episode :
+
+- Mistral Discovery vs Anthropic : le grand schisme entre IA ouverte et modération stricte
+    Hacker News : https://mistral.ai/news/mistral-discovery/
+    Numerama : https://www.numerama.com/sciences/2406709-la-science-de-demain-ne-peut-pas-se-construire-a-huis-clos-alors-quanthropic-bride-claude-le-francais-mistral-veut-mettre-ses-ia-les-plus-avancees-entre-les-mains-de-tous-les.html
+    Hacker News : https://claude.com/changelog/claude-opus-5-6-data-retention
+    Hacker News : https://news.ycombinator.com/item?id=51002983
+    Next.ink : https://next.ink/275183/de-nouveaux-modeles-dia-chez-anthropic-et-openai-avec-toujours-plus-de-restrictions/
+- Exploit spatial : SpaceX réussit le premier rattrapage intégral du Starship et de son booster
+    Ars Technica : https://arstechnica.com/space/2026/12/spacex-just-seized-the-holy-grail-of-rocketry-on-the-mudflats-of-south-texas/
+    Numerama : https://www.numerama.com/sciences/2406797-starship-vol-16-spacex-reussit-la-recuperation-du-vaisseau-au-lendemain-de-celle-du-super-heavy-le-premier-double-orbital-de-lhistoire.html
+    Hacker News : https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt
+    Numerama : https://www.numerama.com/sciences/2404727-starship-en-route-vers-un-double-historique-pour-son-16e-vol-apres-le-super-heavy-suivez-en-direct-la-recuperation-du-vaisseau-ce-soir.html
+- Meta Muse Network : quand les agents IA apprennent à collaborer en réseaux
+    Next.ink : https://next.ink/275256/muse-network-les-agents-ia-de-meta-peuvent-maintenant-discuter-entre-eux/
+    Google DeepMind : https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/
+    Next.ink : https://next.ink/275216/les-mesures-elementaires-pour-se-parer-des-cyberattaques-dessaims-dagents-ia/
+- Géopolitique des puces : le Congrès américain durcit drastiquement les contrôles à l'exportation
+    Ars Technica : https://arstechnica.com/tech-policy/2026/12/congress-just-made-it-a-lot-harder-for-trump-to-keep-his-trade-truce-with-china/
+    Next.ink : https://next.ink/275197/les-us-adoptent-la-loi-sur-le-controle-des-puces-a-lexport-leurope-et-asml-grincent-des-dents/
+- Géologie lunaire : les roches d'Apollo 17 révèlent leurs secrets 50 ans après leur collecte
+    ScienceDaily : https://www.sciencedaily.com/releases/2026/12/261222065140.htm
+
+Genere automatiquement par Culture G.</description>
+      <itunes:summary>Mistral lance son offensive pour la science ouverte face aux restrictions d'Anthropic, pendant que SpaceX réalise le tout premier rattrapage intégral du Starship et de son booster. Analyse d'une journée charnière entre code souverain, géopolitique des puces et géologie lunaire.
+
+Sources de cet episode :
+
+- Mistral Discovery vs Anthropic : le grand schisme entre IA ouverte et modération stricte
+    Hacker News : https://mistral.ai/news/mistral-discovery/
+    Numerama : https://www.numerama.com/sciences/2406709-la-science-de-demain-ne-peut-pas-se-construire-a-huis-clos-alors-quanthropic-bride-claude-le-francais-mistral-veut-mettre-ses-ia-les-plus-avancees-entre-les-mains-de-tous-les.html
+    Hacker News : https://claude.com/changelog/claude-opus-5-6-data-retention
+    Hacker News : https://news.ycombinator.com/item?id=51002983
+    Next.ink : https://next.ink/275183/de-nouveaux-modeles-dia-chez-anthropic-et-openai-avec-toujours-plus-de-restrictions/
+- Exploit spatial : SpaceX réussit le premier rattrapage intégral du Starship et de son booster
+    Ars Technica : https://arstechnica.com/space/2026/12/spacex-just-seized-the-holy-grail-of-rocketry-on-the-mudflats-of-south-texas/
+    Numerama : https://www.numerama.com/sciences/2406797-starship-vol-16-spacex-reussit-la-recuperation-du-vaisseau-au-lendemain-de-celle-du-super-heavy-le-premier-double-orbital-de-lhistoire.html
+    Hacker News : https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt
+    Numerama : https://www.numerama.com/sciences/2404727-starship-en-route-vers-un-double-historique-pour-son-16e-vol-apres-le-super-heavy-suivez-en-direct-la-recuperation-du-vaisseau-ce-soir.html
+- Meta Muse Network : quand les agents IA apprennent à collaborer en réseaux
+    Next.ink : https://next.ink/275256/muse-network-les-agents-ia-de-meta-peuvent-maintenant-discuter-entre-eux/
+    Google DeepMind : https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/
+    Next.ink : https://next.ink/275216/les-mesures-elementaires-pour-se-parer-des-cyberattaques-dessaims-dagents-ia/
+- Géopolitique des puces : le Congrès américain durcit drastiquement les contrôles à l'exportation
+    Ars Technica : https://arstechnica.com/tech-policy/2026/12/congress-just-made-it-a-lot-harder-for-trump-to-keep-his-trade-truce-with-china/
+    Next.ink : https://next.ink/275197/les-us-adoptent-la-loi-sur-le-controle-des-puces-a-lexport-leurope-et-asml-grincent-des-dents/
+- Géologie lunaire : les roches d'Apollo 17 révèlent leurs secrets 50 ans après leur collecte
+    ScienceDaily : https://www.sciencedaily.com/releases/2026/12/261222065140.htm
+
+Genere automatiquement par Culture G.</itunes:summary>
+      <itunes:subtitle>Mistral lance son offensive pour la science ouverte face aux restrictions d'Anthropic, pendant que SpaceX réalise le tout premier rattrapage intégral du Starship et de son booster. Analyse d'une journée charnière entre code souverain, géopolitique des puc</itunes:subtitle>
+      <itunes:duration>00:15:09</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <enclosure url="https://scadagoal.github.io/culture-g/episodes/2026-12-23.mp3" length="7275308" type="audio/mpeg"/>
+    </item>
     <item>
       <title>OpenAI, science et fronde contre Anthropic</title>
       <link>https://scadagoal.github.io/culture-g/</link>
@@ -2488,49 +2551,6 @@ Genere automatiquement par Culture G.</itunes:summary>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
       <enclosure url="https://scadagoal.github.io/culture-g/episodes/2026-10-25.mp3" length="5614317" type="audio/mpeg"/>
-    </item>
-    <item>
-      <title>Kimi K3.1 Pro bouscule le code, 1Password et l'adieu de Quad9</title>
-      <link>https://scadagoal.github.io/culture-g/</link>
-      <guid isPermaLink="false">culture-g-2026-10-24</guid>
-      <pubDate>Sat, 24 Oct 2026 04:57:09 +0000</pubDate>
-      <description>Le laboratoire chinois Moonshot AI dévoile Kimi K3.1 Pro et dépasse les modèles américains sur le code en ligne de commande. Pendant ce temps, 1Password veut connecter les agents IA sans leur donner vos clés, et Quad9 claque la porte de la France.
-
-Sources de cet episode :
-
-- Sortie de Kimi K3.1 Pro : le labo chinois Moonshot accélère sur le raisonnement
-    Hacker News : https://www.kimi.ai/blog/kimi-k3-1-pro
-- 1Password for Agents : laisser l'IA agir sans révéler vos mots de passe
-    Numerama : https://www.numerama.com/tech/2359721-1password-a-un-plan-pour-laisser-les-agents-ia-acceder-a-vos-comptes-sans-exposer-vos-mots-de-passe.html
-    Next.ink : https://next.ink/brief-article/1password-permet-aux-agents-dutiliser-les-mots-de-passe-mais-sans-les-voir/
-- DNS et droit d'auteur : Quad9 stoppe son service en France après une condamnation
-    Numerama : https://www.numerama.com/politique/2359951-dns-9-9-9-9-quad9-coupera-son-service-en-france-le-24-novembre-apres-une-condamnation-liee-au-piratage.html
-    Next.ink : https://next.ink/263502/dns-quad9-quitte-la-france-apres-avoir-ete-condamnee-face-a-bein-pour-defaut-de-blocage/
-- Neurologie aviaire : les corbeaux traitent les images deux fois plus vite que nous
-    Ars Technica : https://arstechnica.com/science/2026/10/crows-can-evaluate-visual-info-twice-as-fast-as-mammals/
-
-Genere automatiquement par Culture G.</description>
-      <itunes:summary>Le laboratoire chinois Moonshot AI dévoile Kimi K3.1 Pro et dépasse les modèles américains sur le code en ligne de commande. Pendant ce temps, 1Password veut connecter les agents IA sans leur donner vos clés, et Quad9 claque la porte de la France.
-
-Sources de cet episode :
-
-- Sortie de Kimi K3.1 Pro : le labo chinois Moonshot accélère sur le raisonnement
-    Hacker News : https://www.kimi.ai/blog/kimi-k3-1-pro
-- 1Password for Agents : laisser l'IA agir sans révéler vos mots de passe
-    Numerama : https://www.numerama.com/tech/2359721-1password-a-un-plan-pour-laisser-les-agents-ia-acceder-a-vos-comptes-sans-exposer-vos-mots-de-passe.html
-    Next.ink : https://next.ink/brief-article/1password-permet-aux-agents-dutiliser-les-mots-de-passe-mais-sans-les-voir/
-- DNS et droit d'auteur : Quad9 stoppe son service en France après une condamnation
-    Numerama : https://www.numerama.com/politique/2359951-dns-9-9-9-9-quad9-coupera-son-service-en-france-le-24-novembre-apres-une-condamnation-liee-au-piratage.html
-    Next.ink : https://next.ink/263502/dns-quad9-quitte-la-france-apres-avoir-ete-condamnee-face-a-bein-pour-defaut-de-blocage/
-- Neurologie aviaire : les corbeaux traitent les images deux fois plus vite que nous
-    Ars Technica : https://arstechnica.com/science/2026/10/crows-can-evaluate-visual-info-twice-as-fast-as-mammals/
-
-Genere automatiquement par Culture G.</itunes:summary>
-      <itunes:subtitle>Le laboratoire chinois Moonshot AI dévoile Kimi K3.1 Pro et dépasse les modèles américains sur le code en ligne de commande. Pendant ce temps, 1Password veut connecter les agents IA sans leur donner vos clés, et Quad9 claque la porte de la France.</itunes:subtitle>
-      <itunes:duration>00:11:47</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-      <itunes:episodeType>full</itunes:episodeType>
-      <enclosure url="https://scadagoal.github.io/culture-g/episodes/2026-10-24.mp3" length="5657517" type="audio/mpeg"/>
     </item>
   </channel>
 </rss>

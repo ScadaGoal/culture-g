@@ -1,5 +1,15 @@
 [
   {
+    "slug": "2026-12-23",
+    "title": "Mistral défie Anthropic, SpaceX capture l'histoire",
+    "teaser": "Mistral lance son offensive pour la science ouverte face aux restrictions d'Anthropic, pendant que SpaceX réalise le tout premier rattrapage intégral du Starship et de son booster. Analyse d'une journée charnière entre code souverain, géopolitique des puces et géologie lunaire.",
+    "notes": "Sources de cet episode :\n\n- Mistral Discovery vs Anthropic : le grand schisme entre IA ouverte et modération stricte\n    Hacker News : https://mistral.ai/news/mistral-discovery/\n    Numerama : https://www.numerama.com/sciences/2406709-la-science-de-demain-ne-peut-pas-se-construire-a-huis-clos-alors-quanthropic-bride-claude-le-francais-mistral-veut-mettre-ses-ia-les-plus-avancees-entre-les-mains-de-tous-les.html\n    Hacker News : https://claude.com/changelog/claude-opus-5-6-data-retention\n    Hacker News : https://news.ycombinator.com/item?id=51002983\n    Next.ink : https://next.ink/275183/de-nouveaux-modeles-dia-chez-anthropic-et-openai-avec-toujours-plus-de-restrictions/\n- Exploit spatial : SpaceX réussit le premier rattrapage intégral du Starship et de son booster\n    Ars Technica : https://arstechnica.com/space/2026/12/spacex-just-seized-the-holy-grail-of-rocketry-on-the-mudflats-of-south-texas/\n    Numerama : https://www.numerama.com/sciences/2406797-starship-vol-16-spacex-reussit-la-recuperation-du-vaisseau-au-lendemain-de-celle-du-super-heavy-le-premier-double-orbital-de-lhistoire.html\n    Hacker News : https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt\n    Numerama : https://www.numerama.com/sciences/2404727-starship-en-route-vers-un-double-historique-pour-son-16e-vol-apres-le-super-heavy-suivez-en-direct-la-recuperation-du-vaisseau-ce-soir.html\n- Meta Muse Network : quand les agents IA apprennent à collaborer en réseaux\n    Next.ink : https://next.ink/275256/muse-network-les-agents-ia-de-meta-peuvent-maintenant-discuter-entre-eux/\n    Google DeepMind : https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/\n    Next.ink : https://next.ink/275216/les-mesures-elementaires-pour-se-parer-des-cyberattaques-dessaims-dagents-ia/\n- Géopolitique des puces : le Congrès américain durcit drastiquement les contrôles à l'exportation\n    Ars Technica : https://arstechnica.com/tech-policy/2026/12/congress-just-made-it-a-lot-harder-for-trump-to-keep-his-trade-truce-with-china/\n    Next.ink : https://next.ink/275197/les-us-adoptent-la-loi-sur-le-controle-des-puces-a-lexport-leurope-et-asml-grincent-des-dents/\n- Géologie lunaire : les roches d'Apollo 17 révèlent leurs secrets 50 ans après leur collecte\n    ScienceDaily : https://www.sciencedaily.com/releases/2026/12/261222065140.htm\n\nGenere automatiquement par Culture G.",
+    "audio": "2026-12-23.mp3",
+    "bytes": 7275308,
+    "duration": 909.35,
+    "published": "2026-12-23T07:11:01.231502+00:00"
+  },
+  {
     "slug": "2026-12-22",
     "title": "OpenAI, science et fronde contre Anthropic",
     "teaser": "OpenAI dévoile GPT-Ada pour la recherche fondamentale tandis qu'Anthropic s'attire les foudres de la tech. Retour également sur la chute de l'hypothèse ETH et le succès de SpaceX.",
@@ -528,15 +538,5 @@
     "bytes": 5614317,
     "duration": 701.72,
     "published": "2026-10-25T05:02:41.595147+00:00"
-  },
-  {
-    "slug": "2026-10-24",
-    "title": "Kimi K3.1 Pro bouscule le code, 1Password et l'adieu de Quad9",
-    "teaser": "Le laboratoire chinois Moonshot AI dévoile Kimi K3.1 Pro et dépasse les modèles américains sur le code en ligne de commande. Pendant ce temps, 1Password veut connecter les agents IA sans leur donner vos clés, et Quad9 claque la porte de la France.",
-    "notes": "Sources de cet episode :\n\n- Sortie de Kimi K3.1 Pro : le labo chinois Moonshot accélère sur le raisonnement\n    Hacker News : https://www.kimi.ai/blog/kimi-k3-1-pro\n- 1Password for Agents : laisser l'IA agir sans révéler vos mots de passe\n    Numerama : https://www.numerama.com/tech/2359721-1password-a-un-plan-pour-laisser-les-agents-ia-acceder-a-vos-comptes-sans-exposer-vos-mots-de-passe.html\n    Next.ink : https://next.ink/brief-article/1password-permet-aux-agents-dutiliser-les-mots-de-passe-mais-sans-les-voir/\n- DNS et droit d'auteur : Quad9 stoppe son service en France après une condamnation\n    Numerama : https://www.numerama.com/politique/2359951-dns-9-9-9-9-quad9-coupera-son-service-en-france-le-24-novembre-apres-une-condamnation-liee-au-piratage.html\n    Next.ink : https://next.ink/263502/dns-quad9-quitte-la-france-apres-avoir-ete-condamnee-face-a-bein-pour-defaut-de-blocage/\n- Neurologie aviaire : les corbeaux traitent les images deux fois plus vite que nous\n    Ars Technica : https://arstechnica.com/science/2026/10/crows-can-evaluate-visual-info-twice-as-fast-as-mammals/\n\nGenere automatiquement par Culture G.",
-    "audio": "2026-10-24.mp3",
-    "bytes": 5657517,
-    "duration": 707.12,
-    "published": "2026-10-24T04:57:09.644168+00:00"
   }
 ]
