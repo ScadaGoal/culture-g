@@ -1,5 +1,15 @@
 [
   {
+    "slug": "2026-12-24",
+    "title": "GPT-Ada, rachat de Hugging Face et énigme d'Apollo 8",
+    "teaser": "De l'accès restreint à GPT-Ada aux tractations autour de Hugging Face, tour d'horizon de l'actualité IA. Découvrez aussi l'étonnante révélation d'un essai nucléaire de 1968 grâce aux archives de la NASA.",
+    "notes": "Sources de cet episode :\n\n- Nouveaux modèles : OpenAI lance le très select GPT-Ada pendant que Mistral affine son 5 Nano\n    Next.ink : https://next.ink/brief-article/gpt-ada-le-nouveau-modele-ia-dopenai-tres-vip/\n    Next.ink : https://next.ink/275296/mistral-5-nano-pour-coder-notre-comparatif-maison-face-a-opus-5-5-et-gpt-6-1-terra/\n- Rachat de Hugging Face à 13 milliards : l'UE se saisit du dossier\n    Next.ink : https://next.ink/brief-article/le-rachat-de-hugging-face-sera-examine-par-bruxelles-a-la-demande-de-nvidia/\n- Quand l'IA repère un essai nucléaire chinois sur une photo d'Apollo 8 de 1968\n    Numerama : https://www.numerama.com/sciences/2407001-en-rentrant-de-la-lune-apollo-8-aurait-photographie-un-essai-nucleaire-chinois-une-ia-repere-ce-detail-reste-inapercu-pendant-58-ans.html\n- Du bois transformé en super-matériau transparent aussi résistant que l'aluminium\n    ScienceDaily : https://www.sciencedaily.com/releases/2026/12/261219011211.htm\n- Grammarly indemnise des auteurs spoliés par ses révisions IA\n    Next.ink : https://next.ink/275453/les-vrais-experts-de-grammarly-obtiennent-reparation-pour-leurs-doubles-ia/\n\nGenere automatiquement par Culture G.",
+    "audio": "2026-12-24.mp3",
+    "bytes": 4474028,
+    "duration": 559.2,
+    "published": "2026-12-24T06:51:49.341482+00:00"
+  },
+  {
     "slug": "2026-12-23",
     "title": "Mistral défie Anthropic, SpaceX capture l'histoire",
     "teaser": "Mistral lance son offensive pour la science ouverte face aux restrictions d'Anthropic, pendant que SpaceX réalise le tout premier rattrapage intégral du Starship et de son booster. Analyse d'une journée charnière entre code souverain, géopolitique des puces et géologie lunaire.",
@@ -528,15 +538,5 @@
     "bytes": 4974189,
     "duration": 621.72,
     "published": "2026-10-26T05:50:05.456552+00:00"
-  },
-  {
-    "slug": "2026-10-25",
-    "title": "IA sans réseau, voix sans texte et forêts rasées",
-    "teaser": "OpenAI découvre que deux IA coupées d'Internet peuvent communiquer via leur matériel partagé, tandis que Block dévoile une voix artificielle affranchie de l'écrit. En Finlande, l'extension d'un centre de données de Google déclenche un scandale environnemental.",
-    "notes": "Sources de cet episode :\n\n- Comment confiner une IA ? Pourquoi couper Internet ne suffit plus selon OpenAI\n    Numerama : https://www.numerama.com/tech/2360327-confiner-lia-devient-un-casse-tete-apres-sa-pause-de-11-jours-openai-explique-pourquoi-couper-internet-ne-suffit-plus.html\n- Dessa : l'IA vocale de Block qui abandonne le texte pour parler comme un humain\n    Numerama : https://www.numerama.com/tech/2360367-je-nai-jamais-entendu-quelque-chose-dartificiel-qui-sonnait-si-humain-cette-ia-parle-comme-nous.html\n- 250 000 arbres rasés en Finlande : le coût environnemental concret des data centers\n    Hacker News : https://nypost.com/2026/10/24/business/google-illegally-tore-down-250k-trees-for-finland-data-center-infuriating-locals-report/\n- Pourquoi la matière devient-elle incassable à l'échelle nanométrique ?\n    Numerama : https://www.numerama.com/sciences/2359887-plus-un-materiau-est-petit-plus-il-est-resistant-pourquoi-les-nanoparticules-sont-mille-fois-plus-resistantes-que-le-meme-metal-a-notre-echelle.html\n- Ce serpent d'Asie qui s'enroule pour fuir quatre fois plus vite\n    ScienceDaily : https://www.sciencedaily.com/releases/2026/10/261023023718.htm\n\nGenere automatiquement par Culture G.",
-    "audio": "2026-10-25.mp3",
-    "bytes": 5614317,
-    "duration": 701.72,
-    "published": "2026-10-25T05:02:41.595147+00:00"
   }
 ]
