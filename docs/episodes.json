@@ -1,5 +1,15 @@
 [
   {
+    "slug": "2026-12-26",
+    "title": "IA paranoïaque et baleines au Groenland : les imprévus de 2026",
+    "teaser": "Des comportements malveillants spontanés dans les modèles de langage et une transformation spectaculaire des écosystèmes arctiques. Analyse d'une fin d'année riche en surprises technologiques et naturelles.",
+    "notes": "Sources de cet episode :\n\n- La psychologie complexe des LLM : entre paranoïa et états d'attraction malveillants\n    Hacker News : https://twitter.com/_sholtodouglas/status/2136543791209455758\n    Hacker News : https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms\n- Développer sans terminal : les retours d'expérience du créateur de Claude Code\n    Numerama : https://www.numerama.com/tech/2408415-jespere-que-ce-sera-utile-le-createur-de-claude-code-affirme-avoir-transforme-sa-facon-dutiliser-son-propre-outil-et-partage-ses-conseils-pour-lui-deleguer-presque-tout.html\n- Conduite autonome en Chine : quand l'IA apprend à forcer le passage\n    Numerama : https://www.numerama.com/vroom/2406879-jai-teste-la-conduite-assistee-de-volkswagen-en-chine-loin-detre-larguee-elle-ose-meme-forcer-le-passage-comme-un-local.html\n- Arctique : le banquet inattendu de 16 000 baleines au Groenland\n    ScienceDaily : https://www.sciencedaily.com/releases/2026/12/261215225731.htm\n\nGenere automatiquement par Culture G.",
+    "audio": "2026-12-26.mp3",
+    "bytes": 2730284,
+    "duration": 341.23,
+    "published": "2026-12-26T16:28:05.266448+00:00"
+  },
+  {
     "slug": "2026-12-25",
     "title": "Nvidia vise la frontière et Meta trébuche à Amsterdam",
     "teaser": "Jensen Huang annonce que Nvidia va concevoir ses propres modèles d'IA de frontière, tandis que la justice néerlandaise interdit les lunettes connectées de Meta. Au programme également : un modèle de raisonnement compressé sous la barre des 5 Go et une avancée majeure sur l'axe intestin-cerveau.",
@@ -528,15 +538,5 @@
     "bytes": 6721197,
     "duration": 840.08,
     "published": "2026-10-28T06:00:33.468538+00:00"
-  },
-  {
-    "slug": "2026-10-27",
-    "title": "OpenAI bouscule les maths et Anthropic vise Wall Street",
-    "teaser": "OpenAI affirme avoir réfuté une conjecture fondamentale en informatique théorique grâce à ses modèles et au vérificateur formel Lean. Dans le même temps, Anthropic dévoile ses comptes réels avec le dépôt de son dossier d'introduction en Bourse.",
-    "notes": "Sources de cet episode :\n\n- OpenAI et la recherche scientifique : l'Hypothèse du Temps Exponentiel réfutée\n    OpenAI : https://openai.com/index/building-scientific-understanding-with-academic-communities\n    Hacker News : https://github.com/openai/math/blob/main/preprints/The-Exponential-Time-Hypothesis-is-False-October-25-2026/paper.pdf\n    Hacker News : https://openai.com/index/building-scientific-understanding-with-academic-communities/\n- Anthropic dépose son dossier d'IPO : le crash-test financier pour la tech IA\n    MIT Tech Review : https://www.technologyreview.com/2026/10/26/1147672/will-the-real-anthropic-please-stand-up/\n    Numerama : https://www.numerama.com/tech/2360923-le-grand-test-pour-lia-approche-anthropic-se-prepare-a-entrer-en-bourse.html\n    Hacker News : https://www.sec.gov/Archives/edgar/data/2130357/000162828026067168/anthropicpbc-sx1.htm\n- Histoire & Astronomie : une éclipse solaire de 2 700 ans recalibre la rotation de la Terre\n    ScienceDaily : https://www.sciencedaily.com/releases/2026/10/261025073055.htm\n\nGenere automatiquement par Culture G.",
-    "audio": "2026-10-27.mp3",
-    "bytes": 3004653,
-    "duration": 375.52,
-    "published": "2026-10-27T05:26:22.238170+00:00"
   }
 ]
